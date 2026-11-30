@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "이랜드월드, 하도급대금 연동 우수기업 선정…공정위원장 표창",
-      "url": "https://n.news.naver.com/mnews/article/001/0016469238"
+      "title": "“최대 40조” 전망까지 나왔다…‘구원투수’ 증안펀드 등판할까 [한강로 경제브리핑]",
+      "url": "https://n.news.naver.com/mnews/article/022/0004179121"
     },
     {
-      "title": "금요일 밤10시 직원 400명 불러내 새벽 귀가시킨  DL 회장",
-      "url": "https://n.news.naver.com/mnews/article/014/0005611041"
+      "title": "기준금리 인상에 은행권 예금금리 ‘들썩’…국민·우리은행 줄인상",
+      "url": "https://n.news.naver.com/mnews/article/016/0002730120"
     },
     {
-      "title": "반도체發 고성장…한은 긴축 딜레마[반도체 호황의 역설①]",
-      "url": "https://n.news.naver.com/mnews/article/003/0014350420"
+      "title": "소매판매 6년 3개월 만에 최대 감소… 정부 \"내년엔 회복 기대\"",
+      "url": "https://n.news.naver.com/mnews/article/469/0000968512"
     },
     {
-      "title": "홈플러스, 영업 중단·재개 반복에 석 달 새 2천200여명 퇴사",
-      "url": "https://n.news.naver.com/mnews/article/001/0016469100"
+      "title": "G마켓, 유튜브 쇼핑과 손잡는다…국내 오픈마켓 최초",
+      "url": "https://n.news.naver.com/mnews/article/011/0004687546"
     },
     {
-      "title": "BGF리테일, 중기부 상생 포상 2관왕…사업영역 보호·동반성장",
-      "url": "https://n.news.naver.com/mnews/article/001/0016469228"
+      "title": "\"CPTPP 농업인 의견, 온라인으로 듣는다\"",
+      "url": "https://n.news.naver.com/mnews/article/088/0001043029"
     },
     {
-      "title": "소득 하위 10% 가처분소득 5년여 만에 최대폭 감소… 상위 10%는 증가",
-      "url": "https://n.news.naver.com/mnews/article/366/0001207982"
+      "title": "코스피, 2%대 올라 5000선 회복…SK하이닉스 5%대 급등",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770705"
     },
     {
-      "title": "증안펀드 20조원대로 커지나… 5대 금융, 그룹별 약정액 최대 2조원 검토",
-      "url": "https://n.news.naver.com/mnews/article/023/0004012290"
+      "title": "블룸버그 \"코스피 폭등락, 닷컴버블 붕괴보다 심해\"",
+      "url": "https://n.news.naver.com/mnews/article/448/0000654183"
     },
     {
-      "title": "신세계백화점, 내달 6일까지 '강원 겨울 미식 유람' 기획전",
-      "url": "https://n.news.naver.com/mnews/article/001/0016469080"
+      "title": "10월까지 국세 432조원…반도체 호황에 101.5조원 더 걷혀",
+      "url": "https://n.news.naver.com/mnews/article/018/0006417458"
     },
     {
-      "title": "세븐일레븐, 연말 샴페인 12종 기획전…프리미엄 라인업 강화",
-      "url": "https://n.news.naver.com/mnews/article/001/0016469199"
+      "title": "신세계몰, 7년 만에 독립...패션·뷰티·명품 집중한다",
+      "url": "https://n.news.naver.com/mnews/article/023/0004012492"
     },
     {
-      "title": "'혼잡 그 자체' 조선소 누비는 자율주행 스타트업에 VC 주목",
-      "url": "https://n.news.naver.com/mnews/article/008/0005447652"
+      "title": "AI로 도시 묵은 숙제 푼다…국토부, 핵심 석·박사 인재 양성 나서",
+      "url": "https://n.news.naver.com/mnews/article/366/0001208169"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 4915.68,
-      "change": 204.47,
-      "change_pct": 4.34
+      "value": 5075.3,
+      "change": 159.62,
+      "change_pct": 3.25
     },
     "kosdaq": {
-      "value": 708.99,
-      "change": 53.28,
-      "change_pct": 8.13
+      "value": 727.83,
+      "change": 18.84,
+      "change_pct": 2.66
     },
     "nasdaq": {
       "value": 24129.5,
@@ -58,17 +58,17 @@
       "change_pct": 2.31
     },
     "usdkrw": {
-      "value": 1333.9,
-      "change": -9.63,
-      "change_pct": -0.72
+      "value": 1336.32,
+      "change": -7.21,
+      "change_pct": -0.54
     }
   },
   "gold": {
-    "price_usd": 3639.6,
-    "price_krw": 4854862,
-    "change": 103.8,
-    "change_pct": 2.94
+    "price_usd": 3689.1,
+    "price_krw": 4929818,
+    "change": 49.5,
+    "change_pct": 1.36
   },
-  "updated": "2026-11-29 10:48",
+  "updated": "2026-11-30 11:22",
   "error": null
 }
