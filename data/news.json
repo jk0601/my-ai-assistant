@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "“최대 40조” 전망까지 나왔다…‘구원투수’ 증안펀드 등판할까 [한강로 경제브리핑]",
-      "url": "https://n.news.naver.com/mnews/article/022/0004179121"
+      "title": "상장사 합병가액 '시가→공정가액' 전환…외부평가·공시 강화",
+      "url": "https://n.news.naver.com/mnews/article/018/0006418242"
     },
     {
-      "title": "기준금리 인상에 은행권 예금금리 ‘들썩’…국민·우리은행 줄인상",
-      "url": "https://n.news.naver.com/mnews/article/016/0002730120"
+      "title": "파마리서치, 대한민국코스닥대상 최고상…알테오젠은 중기부 장관상",
+      "url": "https://n.news.naver.com/mnews/article/014/0005612539"
     },
     {
-      "title": "소매판매 6년 3개월 만에 최대 감소… 정부 \"내년엔 회복 기대\"",
-      "url": "https://n.news.naver.com/mnews/article/469/0000968512"
+      "title": "'72년생' 국민은행장 파격 발탁…연말 인사 판 흔드나",
+      "url": "https://n.news.naver.com/mnews/article/119/0003161625"
     },
     {
-      "title": "G마켓, 유튜브 쇼핑과 손잡는다…국내 오픈마켓 최초",
-      "url": "https://n.news.naver.com/mnews/article/011/0004687546"
+      "title": "노인 고용률 OECD 압도적 1위인데… 76세 이상 절반은 빈곤층",
+      "url": "https://n.news.naver.com/mnews/article/469/0000968828"
     },
     {
-      "title": "\"CPTPP 농업인 의견, 온라인으로 듣는다\"",
-      "url": "https://n.news.naver.com/mnews/article/088/0001043029"
+      "title": "장 볼수록 혜택 쌓인다…'e리워드' 선보인 이마트",
+      "url": "https://n.news.naver.com/mnews/article/014/0005612165"
     },
     {
-      "title": "코스피, 2%대 올라 5000선 회복…SK하이닉스 5%대 급등",
-      "url": "https://n.news.naver.com/mnews/article/009/0005770705"
+      "title": "국민연금, 대체투자 위탁운용 산정서 ‘프로젝트 펀드’ 제외 [시그널]",
+      "url": "https://n.news.naver.com/mnews/article/011/0004688281"
     },
     {
-      "title": "블룸버그 \"코스피 폭등락, 닷컴버블 붕괴보다 심해\"",
-      "url": "https://n.news.naver.com/mnews/article/448/0000654183"
+      "title": "\"서울 핵심지 꺾여도 내년 수도권 집값 2~3% 오를 것\"",
+      "url": "https://n.news.naver.com/mnews/article/014/0005612589"
     },
     {
-      "title": "10월까지 국세 432조원…반도체 호황에 101.5조원 더 걷혀",
-      "url": "https://n.news.naver.com/mnews/article/018/0006417458"
+      "title": "수협은행장 선임 5차례 연속 불발...차기 행장 인선 해 넘긴다",
+      "url": "https://n.news.naver.com/mnews/article/014/0005612465"
     },
     {
-      "title": "신세계몰, 7년 만에 독립...패션·뷰티·명품 집중한다",
-      "url": "https://n.news.naver.com/mnews/article/023/0004012492"
+      "title": "11월 수출 1216억달러 '역대 최대'…반도체 비중 50% 넘었다",
+      "url": "https://n.news.naver.com/mnews/article/008/0005448796"
     },
     {
-      "title": "AI로 도시 묵은 숙제 푼다…국토부, 핵심 석·박사 인재 양성 나서",
-      "url": "https://n.news.naver.com/mnews/article/366/0001208169"
+      "title": "빙그레, 요거트·아이스크림 일부 제품 가격 인상",
+      "url": "https://n.news.naver.com/mnews/article/052/0002440716"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5075.3,
-      "change": 159.62,
-      "change_pct": 3.25
+      "value": 5284.58,
+      "change": 63.41,
+      "change_pct": 1.21
     },
     "kosdaq": {
-      "value": 727.83,
-      "change": 18.84,
-      "change_pct": 2.66
+      "value": 731.72,
+      "change": -4.83,
+      "change_pct": -0.66
     },
     "nasdaq": {
-      "value": 24129.5,
-      "change": 543.7,
-      "change_pct": 2.31
+      "value": 24479.21,
+      "change": 349.71,
+      "change_pct": 1.45
     },
     "usdkrw": {
-      "value": 1336.32,
-      "change": -7.21,
-      "change_pct": -0.54
+      "value": 1325.46,
+      "change": -6.01,
+      "change_pct": -0.45
     }
   },
   "gold": {
-    "price_usd": 3689.1,
-    "price_krw": 4929818,
-    "change": 49.5,
-    "change_pct": 1.36
+    "price_usd": 3684.6,
+    "price_krw": 4883790,
+    "change": 18.8,
+    "change_pct": 0.51
   },
-  "updated": "2026-11-30 11:22",
+  "updated": "2026-12-01 18:40",
   "error": null
 }
