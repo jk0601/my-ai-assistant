@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "상장사 합병가액 '시가→공정가액' 전환…외부평가·공시 강화",
-      "url": "https://n.news.naver.com/mnews/article/018/0006418242"
+      "title": "버핏, 한복 입고 찾았던 대구 인연 재조명…국내기업 투자도",
+      "url": "https://n.news.naver.com/mnews/article/422/0000932097"
     },
     {
-      "title": "파마리서치, 대한민국코스닥대상 최고상…알테오젠은 중기부 장관상",
-      "url": "https://n.news.naver.com/mnews/article/014/0005612539"
+      "title": "여야, 국채 상환 5조·지방교부세 10.8조 늘려 미래기금 절충",
+      "url": "https://n.news.naver.com/mnews/article/028/0002835122"
     },
     {
-      "title": "'72년생' 국민은행장 파격 발탁…연말 인사 판 흔드나",
-      "url": "https://n.news.naver.com/mnews/article/119/0003161625"
+      "title": "20만전자·132만닉스 재탈환…\"내년 코스피 최대 9300 간다”",
+      "url": "https://n.news.naver.com/mnews/article/215/0001274698"
     },
     {
-      "title": "노인 고용률 OECD 압도적 1위인데… 76세 이상 절반은 빈곤층",
-      "url": "https://n.news.naver.com/mnews/article/469/0000968828"
+      "title": "한국은행 \"근원물가 3% 내외 높은 오름세 이어갈 것\"",
+      "url": "https://n.news.naver.com/mnews/article/214/0001539435"
     },
     {
-      "title": "장 볼수록 혜택 쌓인다…'e리워드' 선보인 이마트",
-      "url": "https://n.news.naver.com/mnews/article/014/0005612165"
+      "title": "차기 하나은행장 후보에 강성묵 하나금융 부회장… 하나카드 대표엔 오정택 부행장 추천",
+      "url": "https://n.news.naver.com/mnews/article/023/0004013069"
     },
     {
-      "title": "국민연금, 대체투자 위탁운용 산정서 ‘프로젝트 펀드’ 제외 [시그널]",
-      "url": "https://n.news.naver.com/mnews/article/011/0004688281"
+      "title": "금융권, 증안펀드 약정액 10% 납입…실탄 1조 확보",
+      "url": "https://n.news.naver.com/mnews/article/014/0005613365"
     },
     {
-      "title": "\"서울 핵심지 꺾여도 내년 수도권 집값 2~3% 오를 것\"",
-      "url": "https://n.news.naver.com/mnews/article/014/0005612589"
+      "title": "내년부터 전기차 배터리 구독한다… 부품 R&D에는 4448억 지원",
+      "url": "https://n.news.naver.com/mnews/article/366/0001208725"
     },
     {
-      "title": "수협은행장 선임 5차례 연속 불발...차기 행장 인선 해 넘긴다",
-      "url": "https://n.news.naver.com/mnews/article/014/0005612465"
+      "title": "“미공개 M&A 정보로 200억대 차익”…상장사·PEF 임원 적발",
+      "url": "https://n.news.naver.com/mnews/article/029/0003062355"
     },
     {
-      "title": "11월 수출 1216억달러 '역대 최대'…반도체 비중 50% 넘었다",
-      "url": "https://n.news.naver.com/mnews/article/008/0005448796"
+      "title": "풀만 먹고 헛헛한 건강식은 그만…“맛있고 즐거운 식사어때요”",
+      "url": "https://n.news.naver.com/mnews/article/025/0003569639"
     },
     {
-      "title": "빙그레, 요거트·아이스크림 일부 제품 가격 인상",
-      "url": "https://n.news.naver.com/mnews/article/052/0002440716"
+      "title": "'집값 띄우기' 의심 미등기 아파트 거래 1천518건 전수조사",
+      "url": "https://n.news.naver.com/mnews/article/001/0016475846"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5284.58,
-      "change": 63.41,
-      "change_pct": 1.21
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 731.72,
-      "change": -4.83,
-      "change_pct": -0.66
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "nasdaq": {
-      "value": 24479.21,
-      "change": 349.71,
-      "change_pct": 1.45
+      "value": 24623.88,
+      "change": -176.17,
+      "change_pct": -0.71
     },
     "usdkrw": {
-      "value": 1325.46,
-      "change": -6.01,
-      "change_pct": -0.45
+      "value": 1325.27,
+      "change": 1.29,
+      "change_pct": 0.1
     }
   },
   "gold": {
-    "price_usd": 3684.6,
-    "price_krw": 4883790,
-    "change": 18.8,
-    "change_pct": 0.51
+    "price_usd": 3674.6,
+    "price_krw": 4869837,
+    "change": 46.9,
+    "change_pct": 1.29
   },
-  "updated": "2026-12-01 18:40",
+  "updated": "2026-12-03 01:32",
   "error": null
 }
