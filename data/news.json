@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "버핏, 한복 입고 찾았던 대구 인연 재조명…국내기업 투자도",
-      "url": "https://n.news.naver.com/mnews/article/422/0000932097"
+      "title": "최태원 장녀 최윤정 SK바이오팜 전략·AX부문장 승진",
+      "url": "https://n.news.naver.com/mnews/article/629/0000558125"
     },
     {
-      "title": "여야, 국채 상환 5조·지방교부세 10.8조 늘려 미래기금 절충",
-      "url": "https://n.news.naver.com/mnews/article/028/0002835122"
+      "title": "\"진짜 바닥이었나?\"…코스피 6일째 상승, 5400선 돌파",
+      "url": "https://n.news.naver.com/mnews/article/018/0006419580"
     },
     {
-      "title": "20만전자·132만닉스 재탈환…\"내년 코스피 최대 9300 간다”",
-      "url": "https://n.news.naver.com/mnews/article/215/0001274698"
+      "title": "신한은행장이 증권사 대표로…정상혁·이선훈 각자대표 체제",
+      "url": "https://n.news.naver.com/mnews/article/018/0006419885"
     },
     {
-      "title": "한국은행 \"근원물가 3% 내외 높은 오름세 이어갈 것\"",
-      "url": "https://n.news.naver.com/mnews/article/214/0001539435"
+      "title": "부동산원 주간 통계 수술대 오르나…국토연구원 “폐지 방안 등 따져봐야” [부동산360]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002732260"
     },
     {
-      "title": "차기 하나은행장 후보에 강성묵 하나금융 부회장… 하나카드 대표엔 오정택 부행장 추천",
-      "url": "https://n.news.naver.com/mnews/article/023/0004013069"
+      "title": "\"올해보다 내년이 더 두렵다\"…소상공인 5곳 중 1곳 폐업 고민",
+      "url": "https://n.news.naver.com/mnews/article/119/0003162469"
     },
     {
-      "title": "금융권, 증안펀드 약정액 10% 납입…실탄 1조 확보",
-      "url": "https://n.news.naver.com/mnews/article/014/0005613365"
+      "title": "원·달러 환율, 4.9원 내린 1321.3원 마감",
+      "url": "https://n.news.naver.com/mnews/article/003/0014362368"
     },
     {
-      "title": "내년부터 전기차 배터리 구독한다… 부품 R&D에는 4448억 지원",
-      "url": "https://n.news.naver.com/mnews/article/366/0001208725"
+      "title": "송보영 아시아나항공 대표, ‘통합 대한항공’ 수장으로…25명 승진",
+      "url": "https://n.news.naver.com/mnews/article/009/0005772984"
     },
     {
-      "title": "“미공개 M&A 정보로 200억대 차익”…상장사·PEF 임원 적발",
-      "url": "https://n.news.naver.com/mnews/article/029/0003062355"
+      "title": "EV공장 연 정의선 \"사람과 로봇 협업해 제조 혁신\"",
+      "url": "https://n.news.naver.com/mnews/article/014/0005614129"
     },
     {
-      "title": "풀만 먹고 헛헛한 건강식은 그만…“맛있고 즐거운 식사어때요”",
-      "url": "https://n.news.naver.com/mnews/article/025/0003569639"
+      "title": "갑질 의혹 당사자 DL회장 사과 빠진 대응책…\"진정성 의심\"",
+      "url": "https://n.news.naver.com/mnews/article/001/0016478131"
     },
     {
-      "title": "'집값 띄우기' 의심 미등기 아파트 거래 1천518건 전수조사",
-      "url": "https://n.news.naver.com/mnews/article/001/0016475846"
+      "title": "하나증권 '투톱 체제'로 재편…WM 수장에 한투 출신 영입",
+      "url": "https://n.news.naver.com/mnews/article/421/0009325859"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5348.86,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 732.2,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 24623.88,
-      "change": -176.17,
-      "change_pct": -0.71
+      "value": 24733.3,
+      "change": 44.29,
+      "change_pct": 0.18
     },
     "usdkrw": {
-      "value": 1325.27,
-      "change": 1.29,
-      "change_pct": 0.1
+      "value": 1318.19,
+      "change": -9.29,
+      "change_pct": -0.7
     }
   },
   "gold": {
-    "price_usd": 3674.6,
-    "price_krw": 4869837,
-    "change": 46.9,
-    "change_pct": 1.29
+    "price_usd": 3772.5,
+    "price_krw": 4972871,
+    "change": 93.0,
+    "change_pct": 2.53
   },
-  "updated": "2026-12-03 01:32",
+  "updated": "2026-12-04 05:49",
   "error": null
 }
