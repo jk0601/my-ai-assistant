@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "최태원 장녀 최윤정 SK바이오팜 전략·AX부문장 승진",
-      "url": "https://n.news.naver.com/mnews/article/629/0000558125"
+      "title": "OECD, 내년 韓 성장 전망 2.6→3.1% 상향…올해는 3.8%",
+      "url": "https://n.news.naver.com/mnews/article/003/0014364869"
     },
     {
-      "title": "\"진짜 바닥이었나?\"…코스피 6일째 상승, 5400선 돌파",
-      "url": "https://n.news.naver.com/mnews/article/018/0006419580"
+      "title": "삼양식품, 식품업계 첫 '10억달러 수출의 탑' 수상",
+      "url": "https://n.news.naver.com/mnews/article/001/0016480735"
     },
     {
-      "title": "신한은행장이 증권사 대표로…정상혁·이선훈 각자대표 체제",
-      "url": "https://n.news.naver.com/mnews/article/018/0006419885"
+      "title": "오픈AI, 경고등 들어왔다 \"4분기 매출, 내부 목표 20% 미달\" WSJ",
+      "url": "https://n.news.naver.com/mnews/article/374/0000547690"
     },
     {
-      "title": "부동산원 주간 통계 수술대 오르나…국토연구원 “폐지 방안 등 따져봐야” [부동산360]",
-      "url": "https://n.news.naver.com/mnews/article/016/0002732260"
+      "title": "NH투자증권, 해킹 정보유출 추가 확인...피해 고객 2919명",
+      "url": "https://n.news.naver.com/mnews/article/648/0000053285"
     },
     {
-      "title": "\"올해보다 내년이 더 두렵다\"…소상공인 5곳 중 1곳 폐업 고민",
-      "url": "https://n.news.naver.com/mnews/article/119/0003162469"
+      "title": "두나무 김형년 부회장 사의…“네이버와 합병 완주할 수 없어”",
+      "url": "https://n.news.naver.com/mnews/article/028/0002835275"
     },
     {
-      "title": "원·달러 환율, 4.9원 내린 1321.3원 마감",
-      "url": "https://n.news.naver.com/mnews/article/003/0014362368"
+      "title": "남궁원 하나생명·양동원 하나저축은행 사장 연임",
+      "url": "https://n.news.naver.com/mnews/article/366/0001209513"
     },
     {
-      "title": "송보영 아시아나항공 대표, ‘통합 대한항공’ 수장으로…25명 승진",
-      "url": "https://n.news.naver.com/mnews/article/009/0005772984"
+      "title": "원·달러 환율, 1.4원 오른 1322.7원 (오후 3시30분)",
+      "url": "https://n.news.naver.com/mnews/article/277/0005852215"
     },
     {
-      "title": "EV공장 연 정의선 \"사람과 로봇 협업해 제조 혁신\"",
-      "url": "https://n.news.naver.com/mnews/article/014/0005614129"
+      "title": "철도망 확충에 역대 최대 236조 투입…GTX-D·E·F 신설",
+      "url": "https://n.news.naver.com/mnews/article/025/0003570127"
     },
     {
-      "title": "갑질 의혹 당사자 DL회장 사과 빠진 대응책…\"진정성 의심\"",
-      "url": "https://n.news.naver.com/mnews/article/001/0016478131"
+      "title": "재경부 내년 예산 39조원…전략형 국부펀드에 5000억원",
+      "url": "https://n.news.naver.com/mnews/article/123/0002395463"
     },
     {
-      "title": "하나증권 '투톱 체제'로 재편…WM 수장에 한투 출신 영입",
-      "url": "https://n.news.naver.com/mnews/article/421/0009325859"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/437/0000523914"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5348.86,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 5241.55,
+      "change": -276.72,
+      "change_pct": -5.01
     },
     "kosdaq": {
-      "value": 732.2,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 711.39,
+      "change": -44.74,
+      "change_pct": -5.92
     },
     "nasdaq": {
-      "value": 24733.3,
-      "change": 44.29,
-      "change_pct": 0.18
+      "value": 24773.02,
+      "change": 84.01,
+      "change_pct": 0.34
     },
     "usdkrw": {
-      "value": 1318.19,
-      "change": -9.29,
-      "change_pct": -0.7
+      "value": 1322.38,
+      "change": -3.2,
+      "change_pct": -0.24
     }
   },
   "gold": {
-    "price_usd": 3772.5,
-    "price_krw": 4972871,
-    "change": 93.0,
-    "change_pct": 2.53
+    "price_usd": 3665.2,
+    "price_krw": 4846787,
+    "change": -105.7,
+    "change_pct": -2.8
   },
-  "updated": "2026-12-04 05:49",
+  "updated": "2026-12-04 19:29",
   "error": null
 }
