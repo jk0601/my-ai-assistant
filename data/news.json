@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "NH투자증권, 해킹으로 고객 2859명 정보 추가 유출",
-      "url": "https://n.news.naver.com/mnews/article/421/0009328117"
+      "title": "세븐일레븐, 日 직수입 '오하요 저지우유푸딩' 2년 280만개 판매",
+      "url": "https://n.news.naver.com/mnews/article/001/0016482474"
     },
     {
-      "title": "오직 매출…IPO 앞둔 오픈AI, 목표 밑돌자 AI주 '흔들'",
-      "url": "https://n.news.naver.com/mnews/article/018/0006420591"
+      "title": "신한금융, '부장 닮은' AI 에이전트 개발…진옥동 \"리더경험 후배에게 전수돼야\"",
+      "url": "https://n.news.naver.com/mnews/article/277/0005852472"
     },
     {
-      "title": "OECD, 한국 성장률 전망 상향…올해 3.8%·내년 3.1%",
-      "url": "https://n.news.naver.com/mnews/article/437/0000524058"
+      "title": "불장에 '금융자산 10억' 부자 50만명 넘었다…1인당 평균 68억 보유",
+      "url": "https://n.news.naver.com/mnews/article/018/0006420757"
     },
     {
-      "title": "김정관 산업부 장관 “무역 성과, 지역·중소기업·국민 모두 확산” 비전 제시",
-      "url": "https://n.news.naver.com/mnews/article/056/0012306853"
+      "title": "비트코인 4만 달러선 급락…양자 공포에 한 달 만 반토막",
+      "url": "https://n.news.naver.com/mnews/article/055/0001408367"
     },
     {
-      "title": "한국 조선업 11월 수주 점유율 14%로 1년 새 반토막…중국은 81%",
-      "url": "https://n.news.naver.com/mnews/article/081/0003706197"
+      "title": "도시락 100만개에 매출 60억원…CU, 리센느 원이 협업 통했다",
+      "url": "https://n.news.naver.com/mnews/article/138/0002251124"
     },
     {
-      "title": "비트코인 지켜온 보안장벽 불안 …'타원곡선 암호'가 뭐길래",
-      "url": "https://n.news.naver.com/mnews/article/009/0005773550"
+      "title": "\"차이티부터 쌍화차까지\" 겨울철 입맛 사로잡을 차(茶) '풍성'[이거 먹어볼까]",
+      "url": "https://n.news.naver.com/mnews/article/003/0014365789"
     },
     {
-      "title": "테일러메이드 '일단' 3.8조원에 팔린다",
-      "url": "https://n.news.naver.com/mnews/article/009/0005773560"
+      "title": "\"韓·日 청년의 참신한 시선 찾는다\" 롯데, 디자인 공모전 개최",
+      "url": "https://n.news.naver.com/mnews/article/003/0014365798"
     },
     {
-      "title": "박홍근, 역대 최대 예산 증액에 \"물가·금리 상승에 민생 대응 위한 것\"",
-      "url": "https://n.news.naver.com/mnews/article/421/0009328210"
+      "title": "美·中 로보택시 질주하는데... 韓, 독자 산업 생태계 구축 시급",
+      "url": "https://n.news.naver.com/mnews/article/014/0005614753"
     },
     {
-      "title": "주유소 기름값 29주째 하락...서울 3주 연속 평균 1천800원대",
-      "url": "https://n.news.naver.com/mnews/article/052/0002442440"
+      "title": "美증시 하루 23시간 거래…6일부터 야간거래 도입",
+      "url": "https://n.news.naver.com/mnews/article/374/0000547793"
     },
     {
-      "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
-      "url": "https://n.news.naver.com/mnews/article/001/0016481644"
+      "title": "국회, 내년도 손실보전 집행 근거 마련…최고가격제 이어지나",
+      "url": "https://n.news.naver.com/mnews/article/001/0016482327"
     }
   ],
   "stocks": {
@@ -58,17 +58,17 @@
       "change_pct": -2.37
     },
     "usdkrw": {
-      "value": 1316.39,
-      "change": -9.19,
-      "change_pct": -0.69
+      "value": 1322.7,
+      "change": 6.31,
+      "change_pct": 0.48
     }
   },
   "gold": {
-    "price_usd": 3820.1,
-    "price_krw": 5028741,
-    "change": 49.2,
-    "change_pct": 1.3
+    "price_usd": 3783.3,
+    "price_krw": 5004170,
+    "change": 12.4,
+    "change_pct": 0.33
   },
-  "updated": "2026-12-05 11:44",
+  "updated": "2026-12-06 11:00",
   "error": null
 }
