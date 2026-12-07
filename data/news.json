@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "세븐일레븐, 日 직수입 '오하요 저지우유푸딩' 2년 280만개 판매",
-      "url": "https://n.news.naver.com/mnews/article/001/0016482474"
+      "title": "오픈AI 부인에도 암호해독설 확산…“FTX 파산때 같은 신뢰위기”",
+      "url": "https://n.news.naver.com/mnews/article/011/0004689896"
     },
     {
-      "title": "신한금융, '부장 닮은' AI 에이전트 개발…진옥동 \"리더경험 후배에게 전수돼야\"",
-      "url": "https://n.news.naver.com/mnews/article/277/0005852472"
+      "title": "LG에너지솔루션 “사이버 공격으로 시스템 선제 차단…글로벌 생산 중단”",
+      "url": "https://n.news.naver.com/mnews/article/029/0003063102"
     },
     {
-      "title": "불장에 '금융자산 10억' 부자 50만명 넘었다…1인당 평균 68억 보유",
-      "url": "https://n.news.naver.com/mnews/article/018/0006420757"
+      "title": "수출입은행, 아시아 넘어 중남미 광물사업 금융협력 확대",
+      "url": "https://n.news.naver.com/mnews/article/008/0005451519"
     },
     {
-      "title": "비트코인 4만 달러선 급락…양자 공포에 한 달 만 반토막",
-      "url": "https://n.news.naver.com/mnews/article/055/0001408367"
+      "title": "내년 성장률 3.9%에도 웃을 수 없는 이유…반도체 빼면 1.6% ‘성장 양극화’",
+      "url": "https://n.news.naver.com/mnews/article/123/0002395580"
     },
     {
-      "title": "도시락 100만개에 매출 60억원…CU, 리센느 원이 협업 통했다",
-      "url": "https://n.news.naver.com/mnews/article/138/0002251124"
+      "title": "송파구 마천5구역 재개발 시공사에 현대건설",
+      "url": "https://n.news.naver.com/mnews/article/277/0005852825"
     },
     {
-      "title": "\"차이티부터 쌍화차까지\" 겨울철 입맛 사로잡을 차(茶) '풍성'[이거 먹어볼까]",
-      "url": "https://n.news.naver.com/mnews/article/003/0014365789"
+      "title": "서울 아파트 상승거래 5개월 연속 하락…강남3구는 이미 ‘하락 우위’",
+      "url": "https://n.news.naver.com/mnews/article/028/0002835675"
     },
     {
-      "title": "\"韓·日 청년의 참신한 시선 찾는다\" 롯데, 디자인 공모전 개최",
-      "url": "https://n.news.naver.com/mnews/article/003/0014365798"
+      "title": "한화금융, 2년 연속 아부다비금융주간 참여…중동시장 공략",
+      "url": "https://n.news.naver.com/mnews/article/277/0005852780"
     },
     {
-      "title": "美·中 로보택시 질주하는데... 韓, 독자 산업 생태계 구축 시급",
-      "url": "https://n.news.naver.com/mnews/article/014/0005614753"
+      "title": "한국타이어, 獨 튜닝 캠페인 첫 오프로드 차량에 타이어 공급",
+      "url": "https://n.news.naver.com/mnews/article/014/0005615086"
     },
     {
-      "title": "美증시 하루 23시간 거래…6일부터 야간거래 도입",
-      "url": "https://n.news.naver.com/mnews/article/374/0000547793"
+      "title": "CU, 2027년 가맹점 상생안 체결…간편식·냉장 디저트 강화",
+      "url": "https://n.news.naver.com/mnews/article/050/0000114217"
     },
     {
-      "title": "국회, 내년도 손실보전 집행 근거 마련…최고가격제 이어지나",
-      "url": "https://n.news.naver.com/mnews/article/001/0016482327"
+      "title": "지투지바이오, 삼성바이오에피스 추가 기술이전 옵션 확보",
+      "url": "https://n.news.naver.com/mnews/article/014/0005615229"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5241.55,
-      "change": -276.72,
-      "change_pct": -5.01
+      "value": 5228.95,
+      "change": -12.6,
+      "change_pct": -0.24
     },
     "kosdaq": {
-      "value": 711.39,
-      "change": -44.74,
-      "change_pct": -5.92
+      "value": 711.85,
+      "change": 0.46,
+      "change_pct": 0.06
     },
     "nasdaq": {
       "value": 24186.78,
@@ -58,17 +58,17 @@
       "change_pct": -2.37
     },
     "usdkrw": {
-      "value": 1322.7,
-      "change": 6.31,
-      "change_pct": 0.48
+      "value": 1315.03,
+      "change": -1.36,
+      "change_pct": -0.1
     }
   },
   "gold": {
-    "price_usd": 3783.3,
-    "price_krw": 5004170,
-    "change": 12.4,
-    "change_pct": 0.33
+    "price_usd": 3794.4,
+    "price_krw": 4989749,
+    "change": 11.1,
+    "change_pct": 0.29
   },
-  "updated": "2026-12-06 11:00",
+  "updated": "2026-12-07 11:12",
   "error": null
 }
