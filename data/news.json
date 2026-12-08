@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "오픈AI 부인에도 암호해독설 확산…“FTX 파산때 같은 신뢰위기”",
-      "url": "https://n.news.naver.com/mnews/article/011/0004689896"
+      "title": "고려아연, 게르마늄 생산 확대…‘몸값 2배’ 수혜 정조준",
+      "url": "https://n.news.naver.com/mnews/article/011/0004690349"
     },
     {
-      "title": "LG에너지솔루션 “사이버 공격으로 시스템 선제 차단…글로벌 생산 중단”",
-      "url": "https://n.news.naver.com/mnews/article/029/0003063102"
+      "title": "LG엔솔, 사이버 공격에 멈췄던 글로벌 공장 15곳 중 10곳 생산 재개",
+      "url": "https://n.news.naver.com/mnews/article/018/0006421662"
     },
     {
-      "title": "수출입은행, 아시아 넘어 중남미 광물사업 금융협력 확대",
-      "url": "https://n.news.naver.com/mnews/article/008/0005451519"
+      "title": "한-카타르 경제협력 확대…LNG 넘어 AI·첨단산업으로",
+      "url": "https://n.news.naver.com/mnews/article/018/0006422113"
     },
     {
-      "title": "내년 성장률 3.9%에도 웃을 수 없는 이유…반도체 빼면 1.6% ‘성장 양극화’",
-      "url": "https://n.news.naver.com/mnews/article/123/0002395580"
+      "title": "2100만개면 충분할까…흔들리는 ‘디지털 금’",
+      "url": "https://n.news.naver.com/mnews/article/119/0003163646"
     },
     {
-      "title": "송파구 마천5구역 재개발 시공사에 현대건설",
-      "url": "https://n.news.naver.com/mnews/article/277/0005852825"
+      "title": "\"메모리 가격 정점 임박\" 美반도체주 '뚝'…삼전닉스 평가는 달랐다",
+      "url": "https://n.news.naver.com/mnews/article/008/0005452016"
     },
     {
-      "title": "서울 아파트 상승거래 5개월 연속 하락…강남3구는 이미 ‘하락 우위’",
-      "url": "https://n.news.naver.com/mnews/article/028/0002835675"
+      "title": "대한항공·진에어, 비행 리뷰 플랫폼 도입…조종사가 비행 복기(종합)",
+      "url": "https://n.news.naver.com/mnews/article/001/0016486591"
     },
     {
-      "title": "한화금융, 2년 연속 아부다비금융주간 참여…중동시장 공략",
-      "url": "https://n.news.naver.com/mnews/article/277/0005852780"
+      "title": "반도체 호황에 수출 1년 새 두 배… 10월 경상흑자 역대 2위",
+      "url": "https://n.news.naver.com/mnews/article/656/0000194835"
     },
     {
-      "title": "한국타이어, 獨 튜닝 캠페인 첫 오프로드 차량에 타이어 공급",
-      "url": "https://n.news.naver.com/mnews/article/014/0005615086"
+      "title": "韓, OECD 가입 30년 만에 경제·혁신 7위로…생산성·규제는 하위권",
+      "url": "https://n.news.naver.com/mnews/article/277/0005853570"
     },
     {
-      "title": "CU, 2027년 가맹점 상생안 체결…간편식·냉장 디저트 강화",
-      "url": "https://n.news.naver.com/mnews/article/050/0000114217"
+      "title": "대구 찾은 최태원 \"AI 시대 지역인재 육성 방안 고민해야\"",
+      "url": "https://n.news.naver.com/mnews/article/014/0005615980"
     },
     {
-      "title": "지투지바이오, 삼성바이오에피스 추가 기술이전 옵션 확보",
-      "url": "https://n.news.naver.com/mnews/article/014/0005615229"
+      "title": "NHN페이코 해킹으로 570만명 개인정보 유출",
+      "url": "https://n.news.naver.com/mnews/article/374/0000548231"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5228.95,
-      "change": -12.6,
-      "change_pct": -0.24
+      "value": 5328.41,
+      "change": 104.47,
+      "change_pct": 2.0
     },
     "kosdaq": {
-      "value": 711.85,
-      "change": 0.46,
-      "change_pct": 0.06
+      "value": 729.53,
+      "change": 22.26,
+      "change_pct": 3.15
     },
     "nasdaq": {
-      "value": 24186.78,
-      "change": -586.24,
-      "change_pct": -2.37
+      "value": 23826.04,
+      "change": -360.74,
+      "change_pct": -1.49
     },
     "usdkrw": {
-      "value": 1315.03,
-      "change": -1.36,
-      "change_pct": -0.1
+      "value": 1321.98,
+      "change": 6.07,
+      "change_pct": 0.46
     }
   },
   "gold": {
-    "price_usd": 3794.4,
-    "price_krw": 4989749,
-    "change": 11.1,
-    "change_pct": 0.29
+    "price_usd": 3808.1,
+    "price_krw": 5034232,
+    "change": 23.3,
+    "change_pct": 0.62
   },
-  "updated": "2026-12-07 11:12",
+  "updated": "2026-12-08 15:57",
   "error": null
 }
