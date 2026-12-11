@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "분당 아파트도 1년9개월만에 하락 전환···서울 낙폭 -0.05%로 커지며 2주 연속 하락",
-      "url": "https://n.news.naver.com/mnews/article/032/0003488220"
+      "title": "보령, 건국대와 우주 생명과학 연구 협력…실증 인프라 확대",
+      "url": "https://n.news.naver.com/mnews/article/366/0001210998"
     },
     {
-      "title": "국세청, AI 탑재한 ‘홈택스’ 앱 개통…맞춤형 세무 안내 강화",
-      "url": "https://n.news.naver.com/mnews/article/666/0000136015"
+      "title": "‘신생아 특공’ 당첨돼도 한번 더 기회",
+      "url": "https://n.news.naver.com/mnews/article/011/0004691971"
     },
     {
-      "title": "롯데온, 고객 714만명 개인정보 유출…보안 취약점 전수 조사",
-      "url": "https://n.news.naver.com/mnews/article/138/0002251720"
+      "title": "두산家 5세 박상수·박상우 나란히 상무 승진…\"성장동력 발굴 박차\"",
+      "url": "https://n.news.naver.com/mnews/article/018/0006424139"
     },
     {
-      "title": "한화오션, 4724억 규모 LNG FSRU 1척 수주… 이틀 새 ‘3.7조’ 기록",
-      "url": "https://n.news.naver.com/mnews/article/366/0001210809"
+      "title": "\"새벽 4시 빗속에 오픈런\"... 하루만에 품절된 맥도날드 '치이카와 해피밀' 대란",
+      "url": "https://n.news.naver.com/mnews/article/469/0000970828"
     },
     {
-      "title": "현대모비스, 상생보증 프로그램 8000억원으로 확대 \"협력사 지원 강화\"",
-      "url": "https://n.news.naver.com/mnews/article/008/0005453607"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/437/0000525010"
     },
     {
-      "title": "농식품부, 익산에 '식물기반식품' 분야 푸드테크 연구지원센터 준공",
-      "url": "https://n.news.naver.com/mnews/article/079/0004218733"
+      "title": "한국투자금융지주, 카디프생명 인수 계약…생명보험업 진출",
+      "url": "https://n.news.naver.com/mnews/article/421/0009340508"
     },
     {
-      "title": "한수원, 체코원전 시공사 재선정 설명회…'협상 결렬' 대우건설 포함 6개사 참여",
-      "url": "https://n.news.naver.com/mnews/article/421/0009338538"
+      "title": "포스코홀딩스, 호주 리튬광산 지분 인수 완료…원료 공급망 강화",
+      "url": "https://n.news.naver.com/mnews/article/081/0003708198"
     },
     {
-      "title": "코웨이 주문 서비스 개인정보 유출...7만8천 명 정보 빠져나가",
-      "url": "https://n.news.naver.com/mnews/article/052/0002445024"
+      "title": "이재용 장남 이지호 해군 중위, UAE 아크부대 파병 자원",
+      "url": "https://n.news.naver.com/mnews/article/366/0001211074"
     },
     {
-      "title": "한국해양수산개발원, 북극 정책 연구·국제협력 기반 넓혔다",
-      "url": "https://n.news.naver.com/mnews/article/277/0005854510"
+      "title": "\"매출 2조 돌파\" 유니클로, 한국서 또 웃었다...영업익 전년비 71%↑",
+      "url": "https://n.news.naver.com/mnews/article/008/0005454305"
     },
     {
-      "title": "LG엔솔, 사이버 공격에 멈췄던 공장 15곳 모두 재가동",
-      "url": "https://n.news.naver.com/mnews/article/022/0004181927"
+      "title": "하나금융, 인천경제계와 상생협력 선언…함영주·박주봉 맞손",
+      "url": "https://n.news.naver.com/mnews/article/277/0005855090"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5351.09,
-      "change": 90.21,
-      "change_pct": 1.71
+      "value": 5064.32,
+      "change": -286.77,
+      "change_pct": -5.36
     },
     "kosdaq": {
-      "value": 733.78,
-      "change": 9.15,
-      "change_pct": 1.26
+      "value": 707.88,
+      "change": -25.9,
+      "change_pct": -3.53
     },
     "nasdaq": {
-      "value": 24063.38,
-      "change": 37.27,
-      "change_pct": 0.16
+      "value": 23334.34,
+      "change": -729.04,
+      "change_pct": -3.03
     },
     "usdkrw": {
-      "value": 1321.1,
-      "change": 3.84,
-      "change_pct": 0.29
+      "value": 1324.16,
+      "change": 7.06,
+      "change_pct": 0.54
     }
   },
   "gold": {
-    "price_usd": 3793.3,
-    "price_krw": 5011328,
-    "change": -8.5,
-    "change_pct": -0.22
+    "price_usd": 3748.7,
+    "price_krw": 4963878,
+    "change": 2.9,
+    "change_pct": 0.08
   },
-  "updated": "2026-12-10 18:09",
+  "updated": "2026-12-11 19:45",
   "error": null
 }
