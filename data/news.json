@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "김제 축사 터에 생태공원, 진안 폐비료공장 철거",
-      "url": "https://n.news.naver.com/mnews/article/277/0005855622"
+      "title": "삼성전자, 스마트안경 보안 강화…반입 규정 정비",
+      "url": "https://n.news.naver.com/mnews/article/018/0006424885"
     },
     {
-      "title": "금값 올들어 20%대↓…金현물시장 출범이래 연간 최대폭 하락",
-      "url": "https://n.news.naver.com/mnews/article/001/0016495640"
+      "title": "HBM 반격 나선 삼성..내년 1위 정조준",
+      "url": "https://n.news.naver.com/mnews/article/008/0005454989"
     },
     {
-      "title": "삼성전자, 토종 AI 반도체 리벨리온에 3000억원 지분 투자 검토",
-      "url": "https://n.news.naver.com/mnews/article/025/0003572134"
+      "title": "뉴발란스, 내년부터 한국법인 직접 운영…광화문에 '런 하우스'",
+      "url": "https://n.news.naver.com/mnews/article/001/0016497259"
     },
     {
-      "title": "\"기업 3곳 중 2곳 내년 투자계획 미정...2021년 조사 이래 최고\"",
-      "url": "https://n.news.naver.com/mnews/article/052/0002446053"
+      "title": "경제6단체, 정년연장 입법 중단 촉구…\"청년 취업 절벽 불러올 것\"",
+      "url": "https://n.news.naver.com/mnews/article/079/0004219994"
     },
     {
-      "title": "“역시 돈이 돈을 버네”…상위 20%가 순자산 65.5% 차지",
-      "url": "https://n.news.naver.com/mnews/article/009/0005777007"
+      "title": "“휴머노이드 두뇌 안전성 입증”… LG전자, 세계 첫 AI 인증",
+      "url": "https://n.news.naver.com/mnews/article/009/0005777545"
     },
     {
-      "title": "한국 재산 관련 세수 비중 OECD 1위…부동산 보유세는 12위",
-      "url": "https://n.news.naver.com/mnews/article/001/0016495596"
+      "title": "정부, 토허구역 37곳 재지정 검토…지역별 연장 기간 차등화할 듯",
+      "url": "https://n.news.naver.com/mnews/article/025/0003572344"
     },
     {
-      "title": "기후부 “승강기 출입 지하주차장서 전기차 충전기 설치 안 돼”",
-      "url": "https://n.news.naver.com/mnews/article/666/0000136354"
+      "title": "저가에 밀린 1세대 커피…엔제리너스 건대역점, 22년 만에 폐점",
+      "url": "https://n.news.naver.com/mnews/article/055/0001410380"
     },
     {
-      "title": "이중근 \"유엔데이 국경일로 지정해야\"…대학생 토론대회서 강조",
-      "url": "https://n.news.naver.com/mnews/article/421/0009341934"
+      "title": "국민연금만 믿다간 부족하다…50대부터 1억 만드는 노후 준비법",
+      "url": "https://n.news.naver.com/mnews/article/003/0014380628"
     },
     {
-      "title": "5년 만에 최대 증가 실질 소매판매, 3분기 회복세 둔화",
-      "url": "https://n.news.naver.com/mnews/article/052/0002446067"
+      "title": "LIG D&A, 방사청과 2500억원 규모 차세대 군용 무전기 후속양산 계약",
+      "url": "https://n.news.naver.com/mnews/article/003/0014381084"
     },
     {
-      "title": "美 상무부, 수입 배터리 등 '국가안보 조사' 착수",
-      "url": "https://n.news.naver.com/mnews/article/422/0000935600"
+      "title": "우리금융, 올해 생산적·포용금융 37.8조 공급…\"年 목표 149% 달성\"",
+      "url": "https://n.news.naver.com/mnews/article/008/0005455038"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5064.32,
-      "change": -286.77,
-      "change_pct": -5.36
+      "value": 5131.24,
+      "change": 66.92,
+      "change_pct": 1.32
     },
     "kosdaq": {
-      "value": 707.88,
-      "change": -25.9,
-      "change_pct": -3.53
+      "value": 734.17,
+      "change": 26.29,
+      "change_pct": 3.71
     },
     "nasdaq": {
       "value": 23587.96,
@@ -58,17 +58,17 @@
       "change_pct": 1.09
     },
     "usdkrw": {
-      "value": 1323.7,
-      "change": -2.21,
-      "change_pct": -0.17
+      "value": 1325.88,
+      "change": -0.03,
+      "change_pct": -0.0
     }
   },
   "gold": {
-    "price_usd": 3743.7,
-    "price_krw": 4955535,
+    "price_usd": 3713.1,
+    "price_krw": 4923125,
     "change": 0.0,
     "change_pct": 0.0
   },
-  "updated": "2026-12-13 17:58",
+  "updated": "2026-12-14 18:17",
   "error": null
 }
