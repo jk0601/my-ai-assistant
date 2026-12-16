@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/052/0002446997"
+      "title": "금감원, 해킹 대응 전담국 신설…여성 부서장 역대 최대 승진",
+      "url": "https://n.news.naver.com/mnews/article/374/0000549734"
     },
     {
-      "title": "신현송 \"상당기간 물가상승률 2% 목표치 웃돌 것..상방 압력 엄중히 인식\"",
-      "url": "https://n.news.naver.com/mnews/article/014/0005619462"
+      "title": "롯데, KAIST와 디자인 협력 확대…기술 넘어 고객경험 혁신",
+      "url": "https://n.news.naver.com/mnews/article/003/0014386231"
     },
     {
-      "title": "소득공제 못받은 국민연금 보험료…연금소득세 자동 차감",
-      "url": "https://n.news.naver.com/mnews/article/003/0014385265"
+      "title": "“AI·양자컴퓨터로도 비트코인 해킹 불가… 해독에 279조년 걸려”",
+      "url": "https://n.news.naver.com/mnews/article/029/0003064753"
     },
     {
-      "title": "SK하닉 20조 자사주 매입 종료 임박…코스피 수급악화 우려(종합)",
-      "url": "https://n.news.naver.com/mnews/article/001/0016500807"
+      "title": "'이주대란' 우려 은마, 이주기간 두 배 늘린 10개월로",
+      "url": "https://n.news.naver.com/mnews/article/215/0001276387"
     },
     {
-      "title": "코스피 장중 4.5% 급락 후 '낙폭 축소' 5000선 사수…코스닥은 상승 전환",
-      "url": "https://n.news.naver.com/mnews/article/123/0002396222"
+      "title": "충남도의회, 석탄화력발전소 환경·건강 피해 대책 특위 출범",
+      "url": "https://n.news.naver.com/mnews/article/079/0004220566"
     },
     {
-      "title": "이스타항공, 20주년 새 얼굴…'푸른별' 달고 매출 1조 시대 연다",
-      "url": "https://n.news.naver.com/mnews/article/014/0005619449"
+      "title": "청와대 앞 모인 재건축 조합원들…'삭발 투쟁' 재초환 폐지 촉구",
+      "url": "https://n.news.naver.com/mnews/article/277/0005857273"
     },
     {
-      "title": "삼성중공업, 미 해군 전투함 정비 자격 획득…'마스가' 사업 확대",
-      "url": "https://n.news.naver.com/mnews/article/215/0001276240"
+      "title": "삼성전자 DX부문 임원 600여명 연봉 동결…노태문 “시장 탓만 할 수 없다”",
+      "url": "https://n.news.naver.com/mnews/article/025/0003573005"
     },
     {
-      "title": "서울 단독주택 공시가 5.45%↑… 최고가 주택 보유세 48% 뛸 듯",
-      "url": "https://n.news.naver.com/mnews/article/366/0001211728"
+      "title": "소폭 반등한 코스피… 외국인 자금 이탈은 지속[마켓뷰]",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212128"
     },
     {
-      "title": "이찬진 “인터넷은행, AI 금융 ‘퍼스트 펭귄’ 돼야”…3사, 규제 개선 촉구",
-      "url": "https://n.news.naver.com/mnews/article/138/0002252135"
+      "title": "서울 20억 집, 10년 살고 팔면 세금 2억1000만원···해외 주요 도시 평균의 45%",
+      "url": "https://n.news.naver.com/mnews/article/032/0003489446"
     },
     {
-      "title": "유럽의회 상임위, 韓 자동차 부품 '유럽산'으로 인정",
-      "url": "https://n.news.naver.com/mnews/article/014/0005619158"
+      "title": "[속보] 신현송 한은 총재 “한은 행정기관 아니다…지방이전 논리 부당”",
+      "url": "https://n.news.naver.com/mnews/article/016/0002737922"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5039.69,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
+      "value": 732.52,
+      "change": 0.0,
+      "change_pct": 0.0
+    },
+    "nasdaq": {
       "value": NaN,
       "change": NaN,
       "change_pct": NaN
     },
-    "nasdaq": {
-      "value": 23344.2,
-      "change": 35.45,
-      "change_pct": 0.15
-    },
     "usdkrw": {
-      "value": 1340.08,
-      "change": 16.76,
-      "change_pct": 1.27
+      "value": 1358.68,
+      "change": 35.44,
+      "change_pct": 2.68
     }
   },
   "gold": {
-    "price_usd": 3717.3,
-    "price_krw": 4981479,
-    "change": 27.7,
-    "change_pct": 0.75
+    "price_usd": 3680.3,
+    "price_krw": 5000350,
+    "change": -57.8,
+    "change_pct": -1.55
   },
-  "updated": "2026-12-16 00:12",
+  "updated": "2026-12-16 18:24",
   "error": null
 }
