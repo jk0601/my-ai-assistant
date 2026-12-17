@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "금감원, 해킹 대응 전담국 신설…여성 부서장 역대 최대 승진",
-      "url": "https://n.news.naver.com/mnews/article/374/0000549734"
+      "title": "\"상승 출발 예상\" 드디어 반등?…美 반도체 급등에 삼전닉스 기대감",
+      "url": "https://n.news.naver.com/mnews/article/018/0006426731"
     },
     {
-      "title": "롯데, KAIST와 디자인 협력 확대…기술 넘어 고객경험 혁신",
-      "url": "https://n.news.naver.com/mnews/article/003/0014386231"
+      "title": "한국은행 부서장, ‘지방 이전 반대’ 단체성명 발표",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212237"
     },
     {
-      "title": "“AI·양자컴퓨터로도 비트코인 해킹 불가… 해독에 279조년 걸려”",
-      "url": "https://n.news.naver.com/mnews/article/029/0003064753"
+      "title": "\"AI·임베디드 금융리스크 대비해야\"…금감원, 은행권에 내부통제 고도화 주문",
+      "url": "https://n.news.naver.com/mnews/article/003/0014388762"
     },
     {
-      "title": "'이주대란' 우려 은마, 이주기간 두 배 늘린 10개월로",
-      "url": "https://n.news.naver.com/mnews/article/215/0001276387"
+      "title": "삼성전자, 美 텍사스 투자 최대 180조원으로 확대… 2나노 이하 공장 3곳 더 짓는다",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212235"
     },
     {
-      "title": "충남도의회, 석탄화력발전소 환경·건강 피해 대책 특위 출범",
-      "url": "https://n.news.naver.com/mnews/article/079/0004220566"
+      "title": "대한항공, 통합 항공사 AOC 승인…17일 '통합 대한항공' 출범",
+      "url": "https://n.news.naver.com/mnews/article/277/0005857278"
     },
     {
-      "title": "청와대 앞 모인 재건축 조합원들…'삭발 투쟁' 재초환 폐지 촉구",
-      "url": "https://n.news.naver.com/mnews/article/277/0005857273"
+      "title": "코스피, 2~3%대 상승 출발해 5100선 재탈환…코스닥도 1%대 올라",
+      "url": "https://n.news.naver.com/mnews/article/009/0005779039"
     },
     {
-      "title": "삼성전자 DX부문 임원 600여명 연봉 동결…노태문 “시장 탓만 할 수 없다”",
-      "url": "https://n.news.naver.com/mnews/article/025/0003573005"
+      "title": "삼성전자, CES 2027서 '북미 특화' 주방가전 대거 전시",
+      "url": "https://n.news.naver.com/mnews/article/008/0005456588"
     },
     {
-      "title": "소폭 반등한 코스피… 외국인 자금 이탈은 지속[마켓뷰]",
-      "url": "https://n.news.naver.com/mnews/article/366/0001212128"
+      "title": "주 5시간 덜 일할까, 월급 10% 더 받을까…직장인 10명 중 7명은 월급 골랐다",
+      "url": "https://n.news.naver.com/mnews/article/022/0004183774"
     },
     {
-      "title": "서울 20억 집, 10년 살고 팔면 세금 2억1000만원···해외 주요 도시 평균의 45%",
-      "url": "https://n.news.naver.com/mnews/article/032/0003489446"
+      "title": "주말부부도 유자녀 가구도…올해부터 연말정산 혜택 확대",
+      "url": "https://n.news.naver.com/mnews/article/052/0002447680"
     },
     {
-      "title": "[속보] 신현송 한은 총재 “한은 행정기관 아니다…지방이전 논리 부당”",
-      "url": "https://n.news.naver.com/mnews/article/016/0002737922"
+      "title": "은행 대출 연체율 0.65%…10월 기준 10년 만에 최고",
+      "url": "https://n.news.naver.com/mnews/article/032/0003489558"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5039.69,
+      "value": 5112.17,
       "change": 0.0,
       "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 732.52,
+      "value": 736.42,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 23448.5,
+      "change": 342.07,
+      "change_pct": 1.48
     },
     "usdkrw": {
-      "value": 1358.68,
-      "change": 35.44,
-      "change_pct": 2.68
+      "value": 1353.07,
+      "change": 12.18,
+      "change_pct": 0.91
     }
   },
   "gold": {
-    "price_usd": 3680.3,
-    "price_krw": 5000350,
-    "change": -57.8,
-    "change_pct": -1.55
+    "price_usd": 3685.8,
+    "price_krw": 4987145,
+    "change": -52.3,
+    "change_pct": -1.4
   },
-  "updated": "2026-12-16 18:24",
+  "updated": "2026-12-17 10:40",
   "error": null
 }
