@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "\"상승 출발 예상\" 드디어 반등?…美 반도체 급등에 삼전닉스 기대감",
-      "url": "https://n.news.naver.com/mnews/article/018/0006426731"
+      "title": "HD현대, 필리핀 조선소서 첫 선박 건조",
+      "url": "https://n.news.naver.com/mnews/article/025/0003573470"
     },
     {
-      "title": "한국은행 부서장, ‘지방 이전 반대’ 단체성명 발표",
-      "url": "https://n.news.naver.com/mnews/article/366/0001212237"
+      "title": "“망한 회사 직원 인정하라”… 아시아나항공 통합 한 대한항공, 첫날부터 신경전",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212393"
     },
     {
-      "title": "\"AI·임베디드 금융리스크 대비해야\"…금감원, 은행권에 내부통제 고도화 주문",
-      "url": "https://n.news.naver.com/mnews/article/003/0014388762"
+      "title": "비트코인, 美 반도체주 강세에도 약세…6100만원선 등락",
+      "url": "https://n.news.naver.com/mnews/article/003/0014391686"
     },
     {
-      "title": "삼성전자, 美 텍사스 투자 최대 180조원으로 확대… 2나노 이하 공장 3곳 더 짓는다",
-      "url": "https://n.news.naver.com/mnews/article/366/0001212235"
+      "title": "SC제일은행 \"인터넷뱅킹 부가서비스에서 고객 236명 정보유출\"",
+      "url": "https://n.news.naver.com/mnews/article/374/0000549955"
     },
     {
-      "title": "대한항공, 통합 항공사 AOC 승인…17일 '통합 대한항공' 출범",
-      "url": "https://n.news.naver.com/mnews/article/277/0005857278"
+      "title": "정년연장법 발의됐지만… 정부추진단, 첫회의 날짜도 못잡았다 [뉴스 투데이]",
+      "url": "https://n.news.naver.com/mnews/article/022/0004183893"
     },
     {
-      "title": "코스피, 2~3%대 상승 출발해 5100선 재탈환…코스닥도 1%대 올라",
-      "url": "https://n.news.naver.com/mnews/article/009/0005779039"
+      "title": "안심신탁 월세에 주택연금까지…내년부터 지방 이주 시 동시 수령 가능",
+      "url": "https://n.news.naver.com/mnews/article/277/0005857733"
     },
     {
-      "title": "삼성전자, CES 2027서 '북미 특화' 주방가전 대거 전시",
-      "url": "https://n.news.naver.com/mnews/article/008/0005456588"
+      "title": "서울 아파트값 하락폭 두 배로…광진·중구도 하락 전환",
+      "url": "https://n.news.naver.com/mnews/article/011/0004693883"
     },
     {
-      "title": "주 5시간 덜 일할까, 월급 10% 더 받을까…직장인 10명 중 7명은 월급 골랐다",
-      "url": "https://n.news.naver.com/mnews/article/022/0004183774"
+      "title": "신세계 강남점, 연매출 4조 돌파… 영국 해러즈와 어깨 나란히",
+      "url": "https://n.news.naver.com/mnews/article/023/0004016050"
     },
     {
-      "title": "주말부부도 유자녀 가구도…올해부터 연말정산 혜택 확대",
-      "url": "https://n.news.naver.com/mnews/article/052/0002447680"
+      "title": "아틀라스, 떨어진 부품 주워 따로 분류…사람이 말로 일도 가르쳐",
+      "url": "https://n.news.naver.com/mnews/article/023/0004015909"
     },
     {
-      "title": "은행 대출 연체율 0.65%…10월 기준 10년 만에 최고",
-      "url": "https://n.news.naver.com/mnews/article/032/0003489558"
+      "title": "KB자산운용 대표에 이현경 현 미래에셋자산운용 부사장",
+      "url": "https://n.news.naver.com/mnews/article/008/0005457061"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5112.17,
+      "value": 5153.66,
       "change": 0.0,
       "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 736.42,
+      "value": 743.46,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 23448.5,
-      "change": 342.07,
-      "change_pct": 1.48
+      "value": 24420.18,
+      "change": 971.68,
+      "change_pct": 4.14
     },
     "usdkrw": {
-      "value": 1353.07,
-      "change": 12.18,
-      "change_pct": 0.91
+      "value": 1336.98,
+      "change": -16.22,
+      "change_pct": -1.2
     }
   },
   "gold": {
-    "price_usd": 3685.8,
-    "price_krw": 4987145,
-    "change": -52.3,
-    "change_pct": -1.4
+    "price_usd": 3710.1,
+    "price_krw": 4960329,
+    "change": 71.3,
+    "change_pct": 1.96
   },
-  "updated": "2026-12-17 10:40",
+  "updated": "2026-12-18 09:06",
   "error": null
 }
