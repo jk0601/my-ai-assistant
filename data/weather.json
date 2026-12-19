@@ -1,10 +1,10 @@
 {
-  "temp": -0.2,
-  "condition": "-3.8°",
-  "high": 3.0,
-  "low": -1.0,
+  "temp": -4.2,
+  "condition": "-8.2°",
+  "high": 2.0,
+  "low": -4.0,
   "wind": "풍속m/s",
   "city": "서울",
-  "updated": "2026-12-18 09:06",
+  "updated": "2026-12-19 09:03",
   "error": null
 }

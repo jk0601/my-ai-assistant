@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "HD현대, 필리핀 조선소서 첫 선박 건조",
-      "url": "https://n.news.naver.com/mnews/article/025/0003573470"
+      "title": "李 정부 첫 해 공기업 부채 포함 나랏빚 2000兆 육박... 역대 최대 폭 증가",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212532"
     },
     {
-      "title": "“망한 회사 직원 인정하라”… 아시아나항공 통합 한 대한항공, 첫날부터 신경전",
-      "url": "https://n.news.naver.com/mnews/article/366/0001212393"
+      "title": "참여연대 등 \"사업성 검증 안된 대미 전략투자…추가송금 중단해야\"",
+      "url": "https://n.news.naver.com/mnews/article/001/0016507396"
     },
     {
-      "title": "비트코인, 美 반도체주 강세에도 약세…6100만원선 등락",
-      "url": "https://n.news.naver.com/mnews/article/003/0014391686"
+      "title": "여당 이어 재경부도 한은 공개 비판…\"파업 거론 과해\"",
+      "url": "https://n.news.naver.com/mnews/article/055/0001411499"
     },
     {
-      "title": "SC제일은행 \"인터넷뱅킹 부가서비스에서 고객 236명 정보유출\"",
-      "url": "https://n.news.naver.com/mnews/article/374/0000549955"
+      "title": "챗GPT 구독료·마라탕 넣고 고사리 빠졌다…소비자물가지수 개편",
+      "url": "https://n.news.naver.com/mnews/article/422/0000937642"
     },
     {
-      "title": "정년연장법 발의됐지만… 정부추진단, 첫회의 날짜도 못잡았다 [뉴스 투데이]",
-      "url": "https://n.news.naver.com/mnews/article/022/0004183893"
+      "title": "삼성중공업, 공정거래 자율준수 평가 'AA' 등급 획득",
+      "url": "https://n.news.naver.com/mnews/article/421/0009352894"
     },
     {
-      "title": "안심신탁 월세에 주택연금까지…내년부터 지방 이주 시 동시 수령 가능",
-      "url": "https://n.news.naver.com/mnews/article/277/0005857733"
+      "title": "'갈아타영' 그 다음 장면[현장너머]",
+      "url": "https://n.news.naver.com/mnews/article/277/0005858217"
     },
     {
-      "title": "서울 아파트값 하락폭 두 배로…광진·중구도 하락 전환",
-      "url": "https://n.news.naver.com/mnews/article/011/0004693883"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/056/0012316348"
     },
     {
-      "title": "신세계 강남점, 연매출 4조 돌파… 영국 해러즈와 어깨 나란히",
-      "url": "https://n.news.naver.com/mnews/article/023/0004016050"
+      "title": "현대차그룹, 새만금 AI DC 투자 '5.8조→10조' 확대",
+      "url": "https://n.news.naver.com/mnews/article/469/0000972338"
     },
     {
-      "title": "아틀라스, 떨어진 부품 주워 따로 분류…사람이 말로 일도 가르쳐",
-      "url": "https://n.news.naver.com/mnews/article/023/0004015909"
+      "title": "마이크론, 분기 매출 636억달러 사상 최대… 내년 HBM 완판·美 패키징 공장 신설",
+      "url": "https://n.news.naver.com/mnews/article/138/0002252630"
     },
     {
-      "title": "KB자산운용 대표에 이현경 현 미래에셋자산운용 부사장",
-      "url": "https://n.news.naver.com/mnews/article/008/0005457061"
+      "title": "외국인, 11월 국내 주식 20조원 가까이 팔아치워…석 달째 순매도",
+      "url": "https://n.news.naver.com/mnews/article/666/0000137255"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5153.66,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 743.46,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "nasdaq": {
-      "value": 24420.18,
-      "change": 971.68,
-      "change_pct": 4.14
+      "value": 24888.18,
+      "change": 468.0,
+      "change_pct": 1.92
     },
     "usdkrw": {
-      "value": 1336.98,
-      "change": -16.22,
-      "change_pct": -1.2
+      "value": 1338.8,
+      "change": -14.4,
+      "change_pct": -1.06
     }
   },
   "gold": {
-    "price_usd": 3710.1,
-    "price_krw": 4960329,
-    "change": 71.3,
-    "change_pct": 1.96
+    "price_usd": 3675.1,
+    "price_krw": 4920224,
+    "change": -59.5,
+    "change_pct": -1.59
   },
-  "updated": "2026-12-18 09:06",
+  "updated": "2026-12-19 09:03",
   "error": null
 }
