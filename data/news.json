@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "李 정부 첫 해 공기업 부채 포함 나랏빚 2000兆 육박... 역대 최대 폭 증가",
-      "url": "https://n.news.naver.com/mnews/article/366/0001212532"
+      "title": "현대차, 피지컬AI 역대급 투자…GPU 5만장으로 로봇·자율차 학습",
+      "url": "https://n.news.naver.com/mnews/article/009/0005780117"
     },
     {
-      "title": "참여연대 등 \"사업성 검증 안된 대미 전략투자…추가송금 중단해야\"",
-      "url": "https://n.news.naver.com/mnews/article/001/0016507396"
+      "title": "버티면 어떻게든 되겠지?…비트코인, 버티다 물린돈 '538조' 최악 “악재 더 남았다”",
+      "url": "https://n.news.naver.com/mnews/article/030/0003498727"
     },
     {
-      "title": "여당 이어 재경부도 한은 공개 비판…\"파업 거론 과해\"",
-      "url": "https://n.news.naver.com/mnews/article/055/0001411499"
+      "title": "유통가, 연말기념 캐릭터 팝업…홈파티 기획전[이번주뭘살까]",
+      "url": "https://n.news.naver.com/mnews/article/001/0016508625"
     },
     {
-      "title": "챗GPT 구독료·마라탕 넣고 고사리 빠졌다…소비자물가지수 개편",
-      "url": "https://n.news.naver.com/mnews/article/422/0000937642"
+      "title": "이번주 전국 주유소 기름값 하락…국제유가는 반등",
+      "url": "https://n.news.naver.com/mnews/article/018/0006427881"
     },
     {
-      "title": "삼성중공업, 공정거래 자율준수 평가 'AA' 등급 획득",
-      "url": "https://n.news.naver.com/mnews/article/421/0009352894"
+      "title": "직장인 압도적 '픽'은 역시 이재용…2위는 의외의 인물?",
+      "url": "https://n.news.naver.com/mnews/article/215/0001276751"
     },
     {
-      "title": "'갈아타영' 그 다음 장면[현장너머]",
-      "url": "https://n.news.naver.com/mnews/article/277/0005858217"
+      "title": "내년 이사 어쩌나…10명 중 7명 “월세 더 오른다”",
+      "url": "https://n.news.naver.com/mnews/article/119/0003168252"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/056/0012316348"
+      "title": "한은 노조 “지방 이전 공개 토론 촉구…李대통령도 언급”",
+      "url": "https://n.news.naver.com/mnews/article/016/0002739278"
     },
     {
-      "title": "현대차그룹, 새만금 AI DC 투자 '5.8조→10조' 확대",
-      "url": "https://n.news.naver.com/mnews/article/469/0000972338"
+      "title": "한은까지 번진 지방이전설…23일 발표 앞두고 금융권 '전운'",
+      "url": "https://n.news.naver.com/mnews/article/421/0009354644"
     },
     {
-      "title": "마이크론, 분기 매출 636억달러 사상 최대… 내년 HBM 완판·美 패키징 공장 신설",
-      "url": "https://n.news.naver.com/mnews/article/138/0002252630"
+      "title": "'아빠는 노후 걱정 없잖아요'…일자리 뺏긴 청년 현실 되나",
+      "url": "https://n.news.naver.com/mnews/article/015/0005367660"
     },
     {
-      "title": "외국인, 11월 국내 주식 20조원 가까이 팔아치워…석 달째 순매도",
-      "url": "https://n.news.naver.com/mnews/article/666/0000137255"
+      "title": "'7만전자·20만닉스' 거론한 그 전문가…이번엔 더 암울한 전망",
+      "url": "https://n.news.naver.com/mnews/article/215/0001276820"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5150.48,
+      "change": -3.18,
+      "change_pct": -0.06
     },
     "kosdaq": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 746.92,
+      "change": 3.46,
+      "change_pct": 0.47
     },
     "nasdaq": {
       "value": 24888.18,
@@ -58,17 +58,17 @@
       "change_pct": 1.92
     },
     "usdkrw": {
-      "value": 1338.8,
-      "change": -14.4,
-      "change_pct": -1.06
+      "value": 1347.0,
+      "change": 8.2,
+      "change_pct": 0.61
     }
   },
   "gold": {
-    "price_usd": 3675.1,
-    "price_krw": 4920224,
-    "change": -59.5,
-    "change_pct": -1.59
+    "price_usd": 3677.9,
+    "price_krw": 4954131,
+    "change": -56.7,
+    "change_pct": -1.52
   },
-  "updated": "2026-12-19 09:03",
+  "updated": "2026-12-20 08:41",
   "error": null
 }
