@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "3개월 넘게 빈 LH 주택, 소득·자산 안 따지고 입주",
-      "url": "https://n.news.naver.com/mnews/article/088/0001047180"
-    },
-    {
-      "title": "“외국인 관광객 잡고 해외 1000호점 돌파”…CU, 내년 사업 전략 공개",
-      "url": "https://n.news.naver.com/mnews/article/016/0002740136"
-    },
-    {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/052/0002449897"
+      "url": "https://n.news.naver.com/mnews/article/055/0001412480"
     },
     {
-      "title": "탄도미사일 탐지·요격까지… HD현대重, ‘다산정약용함’ 인도",
-      "url": "https://n.news.naver.com/mnews/article/011/0004695328"
+      "title": "하락장에 비트코인 '줍줍'…스트래티지, 매입량 3배 늘려 85만 개 확보",
+      "url": "https://n.news.naver.com/mnews/article/421/0009359003"
     },
     {
-      "title": "코스피, 美반도체 수출통제법 통과에 개장초 1%대 약세(종합)",
-      "url": "https://n.news.naver.com/mnews/article/001/0016513171"
+      "title": "[속보] 국민일자리 프로젝트...11.5조 투입, 239만 명 '일자리·훈련 기회' 지원",
+      "url": "https://n.news.naver.com/mnews/article/052/0002450224"
     },
     {
-      "title": "4년 연속 CES 참가하는 에이피알…미용 의료기기 글로벌 시장 공략",
-      "url": "https://n.news.naver.com/mnews/article/009/0005781037"
+      "title": "LG이노텍 카메라 모듈, 우주서 첫 지구촬영 성공",
+      "url": "https://n.news.naver.com/mnews/article/001/0016515467"
     },
     {
-      "title": "삼성전자 노태문 “에이전틱 AI, 개개인 취향에 맞는 서비스 제공할 것”",
-      "url": "https://n.news.naver.com/mnews/article/029/0003065692"
+      "title": "“한은 적립금 빼서 서민금융 활용” 괜찮다는 與…무엇이 문제일까",
+      "url": "https://n.news.naver.com/mnews/article/023/0004016888"
     },
     {
-      "title": "더 커진 OLED, 원가는 낮췄다…LG디스플레이 ‘97인치’ 공개",
-      "url": "https://n.news.naver.com/mnews/article/011/0004695382"
+      "title": "SK하닉, 실리콘밸리에 AI 테스트베드 구축",
+      "url": "https://n.news.naver.com/mnews/article/018/0006429338"
     },
     {
-      "title": "KB證 “삼성전자, 내년 HBM 점유율 40%…SK하이닉스 제치고 1위” [코주부]",
-      "url": "https://n.news.naver.com/mnews/article/011/0004695279"
+      "title": "노후 산단 재생사업에 경주·대전·창원 3곳 선정",
+      "url": "https://n.news.naver.com/mnews/article/011/0004695676"
     },
     {
-      "title": "햇살론 성실히 갚으면 이자 절반 환급…자영업자 5.4조 채무조정[2027 경제정책]",
-      "url": "https://n.news.naver.com/mnews/article/003/0014398791"
+      "title": "지투지바이오, 메타바이오메드 공개매수 무산…489억원 회수",
+      "url": "https://n.news.naver.com/mnews/article/014/0005623458"
+    },
+    {
+      "title": "포스코인터, 인니 해상 가스전 지분 인수...1억2천만 달러 규모",
+      "url": "https://n.news.naver.com/mnews/article/119/0003169659"
+    },
+    {
+      "title": "가정용 전기요금, 내년 상반기 인상 추진",
+      "url": "https://n.news.naver.com/mnews/article/023/0004017030"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5205.09,
-      "change": -85.25,
-      "change_pct": -1.61
+      "value": 5306.41,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 749.87,
-      "change": -9.32,
-      "change_pct": -1.23
+      "value": 746.44,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25017.28,
-      "change": 129.1,
-      "change_pct": 0.52
+      "value": 24745.98,
+      "change": -271.3,
+      "change_pct": -1.08
     },
     "usdkrw": {
-      "value": 1337.58,
-      "change": -4.82,
-      "change_pct": -0.36
+      "value": 1336.08,
+      "change": 4.57,
+      "change_pct": 0.34
     }
   },
   "gold": {
-    "price_usd": 3633.9,
-    "price_krw": 4860631,
-    "change": 0.0,
-    "change_pct": 0.0
+    "price_usd": 3617.0,
+    "price_krw": 4832601,
+    "change": -18.9,
+    "change_pct": -0.52
   },
-  "updated": "2026-12-22 11:31",
+  "updated": "2026-12-23 09:56",
   "error": null
 }
