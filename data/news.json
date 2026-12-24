@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/055/0001412480"
+      "title": "미·중 무역 휴전 6개월 연장…나스닥 1.1% ↑[뉴욕증시]",
+      "url": "https://n.news.naver.com/mnews/article/277/0005860528"
     },
     {
-      "title": "하락장에 비트코인 '줍줍'…스트래티지, 매입량 3배 늘려 85만 개 확보",
-      "url": "https://n.news.naver.com/mnews/article/421/0009359003"
+      "title": "보람그룹, 정상JLS와 업무협약…라이프케어 사업 교육 분야로 확대",
+      "url": "https://n.news.naver.com/mnews/article/014/0005624126"
     },
     {
-      "title": "[속보] 국민일자리 프로젝트...11.5조 투입, 239만 명 '일자리·훈련 기회' 지원",
-      "url": "https://n.news.naver.com/mnews/article/052/0002450224"
+      "title": "174곳 3.5만명 대이동…금감원·국책은행 서울 잔류(종합)[공공기관 이전]",
+      "url": "https://n.news.naver.com/mnews/article/003/0014401695"
     },
     {
-      "title": "LG이노텍 카메라 모듈, 우주서 첫 지구촬영 성공",
-      "url": "https://n.news.naver.com/mnews/article/001/0016515467"
+      "title": "자오창펑 \"비트코인, 나흘만에도 양자내성 업그레이드 가능해\"",
+      "url": "https://n.news.naver.com/mnews/article/018/0006430445"
     },
     {
-      "title": "“한은 적립금 빼서 서민금융 활용” 괜찮다는 與…무엇이 문제일까",
-      "url": "https://n.news.naver.com/mnews/article/023/0004016888"
+      "title": "구스다운 점퍼 9종 함량·안전성 ‘기준 충족’…보온성은 차이",
+      "url": "https://n.news.naver.com/mnews/article/056/0012318857"
     },
     {
-      "title": "SK하닉, 실리콘밸리에 AI 테스트베드 구축",
-      "url": "https://n.news.naver.com/mnews/article/018/0006429338"
+      "title": "자사주 매입 100조면 뭐하나…38조는 삼전닉스 직원용",
+      "url": "https://n.news.naver.com/mnews/article/018/0006430187"
     },
     {
-      "title": "노후 산단 재생사업에 경주·대전·창원 3곳 선정",
-      "url": "https://n.news.naver.com/mnews/article/011/0004695676"
+      "title": "농협금융 차기 회장에 이세훈 금감원 수석부원장 내정",
+      "url": "https://n.news.naver.com/mnews/article/001/0016517872"
     },
     {
-      "title": "지투지바이오, 메타바이오메드 공개매수 무산…489억원 회수",
-      "url": "https://n.news.naver.com/mnews/article/014/0005623458"
+      "title": "하정우 결혼식 샴페인 편의점서 만난다…세븐일레븐, 전국 출시",
+      "url": "https://n.news.naver.com/mnews/article/421/0009362948"
     },
     {
-      "title": "포스코인터, 인니 해상 가스전 지분 인수...1억2천만 달러 규모",
-      "url": "https://n.news.naver.com/mnews/article/119/0003169659"
+      "title": "집값 상승 기대감 '뚝' 3월 이후 최대 낙폭⋯소비심리 3개월 연속 하락",
+      "url": "https://n.news.naver.com/mnews/article/031/0001086827"
     },
     {
-      "title": "가정용 전기요금, 내년 상반기 인상 추진",
-      "url": "https://n.news.naver.com/mnews/article/023/0004017030"
+      "title": "피치, 韓 국가신용등급 'AA-' 유지…전망 '안정적'",
+      "url": "https://n.news.naver.com/mnews/article/374/0000551109"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5306.41,
+      "value": 5268.09,
       "change": 0.0,
       "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 746.44,
+      "value": 741.72,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 24745.98,
-      "change": -271.3,
-      "change_pct": -1.08
+      "value": 25028.96,
+      "change": 282.98,
+      "change_pct": 1.14
     },
     "usdkrw": {
-      "value": 1336.08,
-      "change": 4.57,
-      "change_pct": 0.34
+      "value": 1336.17,
+      "change": -0.16,
+      "change_pct": -0.01
     }
   },
   "gold": {
-    "price_usd": 3617.0,
-    "price_krw": 4832601,
-    "change": -18.9,
-    "change_pct": -0.52
+    "price_usd": 3629.2,
+    "price_krw": 4849228,
+    "change": 21.9,
+    "change_pct": 0.61
   },
-  "updated": "2026-12-23 09:56",
+  "updated": "2026-12-24 10:04",
   "error": null
 }
