@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "“30대에 아파트 4채, 자산 27억” 월급 200만원 받던 간호사였는데…인생 바꾼 건 ‘명품백’ 하나",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696595"
+      "title": "한물간 줄 알았는데…일주일 만에 82% 폭등한 기업의 반전",
+      "url": "https://n.news.naver.com/mnews/article/015/0005369981"
     },
     {
-      "title": "‘관세청마저 뚫렸다’ AI 해킹에 여행자 86만명 개인정보 유출 추정",
-      "url": "https://n.news.naver.com/mnews/article/119/0003170696"
+      "title": "핫도그 한 팩, 1만원으론 역부족",
+      "url": "https://n.news.naver.com/mnews/article/243/0000107611"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/056/0012320606"
+      "url": "https://n.news.naver.com/mnews/article/422/0000939988"
     },
     {
-      "title": "유럽, 中전기차 하청기지로 전락… 日은 70년 숙적끼리 동맹",
-      "url": "https://n.news.naver.com/mnews/article/023/0004017471"
+      "title": "KB·신한·하나·우리금융, 포용금융 전담 조직 강화",
+      "url": "https://n.news.naver.com/mnews/article/023/0004017615"
     },
     {
-      "title": "더 내고 늦게 받으면 이득?… ‘국민연금 재테크’의 함정",
-      "url": "https://n.news.naver.com/mnews/article/081/0003712264"
+      "title": "연말 코스피 11조 팔고 떠난 외국인...새해엔 돌아올까",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696705"
     },
     {
-      "title": "세 항공사가 날아도…멀기만 한 ‘제2의 아시아나’",
-      "url": "https://n.news.naver.com/mnews/article/243/0000107602"
+      "title": "집값 열쇠는 워싱턴에…美 금리 인하 시점이 내년 집값 좌우",
+      "url": "https://n.news.naver.com/mnews/article/079/0004224030"
     },
     {
-      "title": "올해 달러 7.9% 뛰어…4년만 가장 높은 연간 상승률 눈앞",
-      "url": "https://n.news.naver.com/mnews/article/654/0000219077"
+      "title": "한우부터 F1 그랑프리 투어까지…현대百, 설 선물 사전 예약",
+      "url": "https://n.news.naver.com/mnews/article/003/0014407753"
     },
     {
-      "title": "새해 영어 공부 결심했다면…백화점 3사 이색 팝업 가볼까[위클리 쇼핑]",
-      "url": "https://n.news.naver.com/mnews/article/003/0014407130"
+      "title": "하나금융, 은행 영업점에 갤러리 카페…발달장애 청년 자립 지원",
+      "url": "https://n.news.naver.com/mnews/article/003/0014407818"
     },
     {
-      "title": "\"올해 5500도 못 맞혔는데\"…내년 코스피 9000 전망에 싸늘한 개미들",
-      "url": "https://n.news.naver.com/mnews/article/215/0001277479"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/052/0002452291"
     },
     {
-      "title": "잇단 해킹에 기업들 사이버보험 가입 증가",
-      "url": "https://n.news.naver.com/mnews/article/032/0003491295"
+      "title": "AI 위협에 비트코인 창시자 선택은?…\"옮기거나 현금화 가능성\"",
+      "url": "https://n.news.naver.com/mnews/article/055/0001413323"
     }
   ],
   "stocks": {
@@ -58,17 +58,17 @@
       "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1336.25,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 1332.78,
+      "change": -3.47,
+      "change_pct": -0.26
     }
   },
   "gold": {
     "price_usd": 3646.7,
-    "price_krw": 4872902,
+    "price_krw": 4860248,
     "change": 28.1,
     "change_pct": 0.78
   },
-  "updated": "2026-12-26 09:48",
+  "updated": "2026-12-27 09:18",
   "error": null
 }
