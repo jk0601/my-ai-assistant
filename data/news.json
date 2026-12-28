@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "한물간 줄 알았는데…일주일 만에 82% 폭등한 기업의 반전",
-      "url": "https://n.news.naver.com/mnews/article/015/0005369981"
+      "title": "'배당·대주주 지정 회피' 수급 혼재…코스피 향방은[마켓뷰]",
+      "url": "https://n.news.naver.com/mnews/article/001/0016522399"
     },
     {
-      "title": "핫도그 한 팩, 1만원으론 역부족",
-      "url": "https://n.news.naver.com/mnews/article/243/0000107611"
+      "title": "금감원, 4대 금융지주 은행장 인선 집중점검…농협금융은 제외",
+      "url": "https://n.news.naver.com/mnews/article/001/0016522279"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/422/0000939988"
+      "title": "70년 이후 태어난 오너가 회장·부회장, 100명 처음 넘었다",
+      "url": "https://n.news.naver.com/mnews/article/025/0003575444"
     },
     {
-      "title": "KB·신한·하나·우리금융, 포용금융 전담 조직 강화",
-      "url": "https://n.news.naver.com/mnews/article/023/0004017615"
+      "title": "자영업자 빚 1100조 육박…금리 0.25%p 오르면 이자 1.9조↑",
+      "url": "https://n.news.naver.com/mnews/article/421/0009366348"
     },
     {
-      "title": "연말 코스피 11조 팔고 떠난 외국인...새해엔 돌아올까",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696705"
-    },
-    {
-      "title": "집값 열쇠는 워싱턴에…美 금리 인하 시점이 내년 집값 좌우",
-      "url": "https://n.news.naver.com/mnews/article/079/0004224030"
-    },
-    {
-      "title": "한우부터 F1 그랑프리 투어까지…현대百, 설 선물 사전 예약",
-      "url": "https://n.news.naver.com/mnews/article/003/0014407753"
-    },
-    {
-      "title": "하나금융, 은행 영업점에 갤러리 카페…발달장애 청년 자립 지원",
-      "url": "https://n.news.naver.com/mnews/article/003/0014407818"
+      "title": "4400만회 조회수 ‘이순채 효과’…이삭토스트 매출 ‘껑충’",
+      "url": "https://n.news.naver.com/mnews/article/021/0002842665"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/052/0002452291"
+      "url": "https://n.news.naver.com/mnews/article/437/0000527557"
     },
     {
-      "title": "AI 위협에 비트코인 창시자 선택은?…\"옮기거나 현금화 가능성\"",
-      "url": "https://n.news.naver.com/mnews/article/055/0001413323"
+      "title": "반도체 경기 기대감 역대 최고인데…제조업 전망은 ‘79’로 하락",
+      "url": "https://n.news.naver.com/mnews/article/032/0003491427"
+    },
+    {
+      "title": "한은 노조위원장 콕 찍은 대통령 “선비정신 발휘하길”",
+      "url": "https://n.news.naver.com/mnews/article/025/0003575484"
+    },
+    {
+      "title": "삼성전자, 새해 맞이 '세일 페스타'…가전부터 스마트폰까지 23개 품목",
+      "url": "https://n.news.naver.com/mnews/article/421/0009367095"
+    },
+    {
+      "title": "현대차그룹, 美 IIHS 안전 평가 3년 연속 최다 선정",
+      "url": "https://n.news.naver.com/mnews/article/119/0003171054"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5246.43,
-      "change": 22.99,
-      "change_pct": 0.44
+      "value": 5199.97,
+      "change": -46.46,
+      "change_pct": -0.89
     },
     "kosdaq": {
-      "value": 737.23,
-      "change": -3.3,
-      "change_pct": -0.45
+      "value": 735.45,
+      "change": -1.78,
+      "change_pct": -0.24
     },
     "nasdaq": {
       "value": 25187.15,
@@ -58,17 +58,17 @@
       "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1332.78,
-      "change": -3.47,
-      "change_pct": -0.26
+      "value": 1334.78,
+      "change": 0.0,
+      "change_pct": 0.0
     }
   },
   "gold": {
-    "price_usd": 3646.7,
-    "price_krw": 4860248,
-    "change": 28.1,
-    "change_pct": 0.78
+    "price_usd": 3637.1,
+    "price_krw": 4854728,
+    "change": -9.6,
+    "change_pct": -0.26
   },
-  "updated": "2026-12-27 09:18",
+  "updated": "2026-12-28 09:29",
   "error": null
 }
