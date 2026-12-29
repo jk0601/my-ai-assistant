@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "'배당·대주주 지정 회피' 수급 혼재…코스피 향방은[마켓뷰]",
-      "url": "https://n.news.naver.com/mnews/article/001/0016522399"
+      "title": "내년 소상공인 정책금융 16.7조 공급…이자 부담 낮춘다",
+      "url": "https://n.news.naver.com/mnews/article/016/0002742852"
     },
     {
-      "title": "금감원, 4대 금융지주 은행장 인선 집중점검…농협금융은 제외",
-      "url": "https://n.news.naver.com/mnews/article/001/0016522279"
+      "title": "금감원, 내년 기업공시서식 개정…임원 보수·성과 공시 연 1회로 조정",
+      "url": "https://n.news.naver.com/mnews/article/030/0003501805"
     },
     {
-      "title": "70년 이후 태어난 오너가 회장·부회장, 100명 처음 넘었다",
-      "url": "https://n.news.naver.com/mnews/article/025/0003575444"
+      "title": "신규 철도사업 103.6조 '역대 최대'…GTX-D·E·F 국가계획 반영",
+      "url": "https://n.news.naver.com/mnews/article/014/0005625871"
     },
     {
-      "title": "자영업자 빚 1100조 육박…금리 0.25%p 오르면 이자 1.9조↑",
-      "url": "https://n.news.naver.com/mnews/article/421/0009366348"
+      "title": "무신사, 개발 직군 허물고 ‘AI 네이티브’ 신입 뽑는다",
+      "url": "https://n.news.naver.com/mnews/article/018/0006431524"
     },
     {
-      "title": "4400만회 조회수 ‘이순채 효과’…이삭토스트 매출 ‘껑충’",
-      "url": "https://n.news.naver.com/mnews/article/021/0002842665"
+      "title": "정부 “한은 세종 이전, 발권력 거절 보복 아냐”… 가짜뉴스 수사 의뢰 경고",
+      "url": "https://n.news.naver.com/mnews/article/023/0004017903"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/437/0000527557"
+      "title": "국민성장펀드, 올해 34.7조원 첨단전략산업에 공급…목표치 초과 달성",
+      "url": "https://n.news.naver.com/mnews/article/029/0003066705"
     },
     {
-      "title": "반도체 경기 기대감 역대 최고인데…제조업 전망은 ‘79’로 하락",
-      "url": "https://n.news.naver.com/mnews/article/032/0003491427"
+      "title": "김기문 중기중앙회장 “대기업 중심 성장 한계…2027년 균형 성장의 해로”",
+      "url": "https://n.news.naver.com/mnews/article/016/0002742838"
     },
     {
-      "title": "한은 노조위원장 콕 찍은 대통령 “선비정신 발휘하길”",
-      "url": "https://n.news.naver.com/mnews/article/025/0003575484"
+      "title": "\"코스피 7764 돼야 본전\"…고점에 산 개미, 외국인 48조 벌 때 29조 잃었다",
+      "url": "https://n.news.naver.com/mnews/article/014/0005625793"
     },
     {
-      "title": "삼성전자, 새해 맞이 '세일 페스타'…가전부터 스마트폰까지 23개 품목",
-      "url": "https://n.news.naver.com/mnews/article/421/0009367095"
+      "title": "셀트리온, 식약처·미국 FDA에 자가면역질환신약 임상1상 신청",
+      "url": "https://n.news.naver.com/mnews/article/001/0016524769"
     },
     {
-      "title": "현대차그룹, 美 IIHS 안전 평가 3년 연속 최다 선정",
-      "url": "https://n.news.naver.com/mnews/article/119/0003171054"
+      "title": "부동산 PF대출 118.4조…금리·공사비 상승에 연체율 올랐다",
+      "url": "https://n.news.naver.com/mnews/article/421/0009369903"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5199.97,
-      "change": -46.46,
-      "change_pct": -0.89
+      "value": 5216.4,
+      "change": 77.31,
+      "change_pct": 1.5
     },
     "kosdaq": {
-      "value": 735.45,
-      "change": -1.78,
-      "change_pct": -0.24
+      "value": 751.05,
+      "change": 13.35,
+      "change_pct": 1.81
     },
     "nasdaq": {
-      "value": 25187.15,
-      "change": 158.19,
-      "change_pct": 0.63
+      "value": 25090.63,
+      "change": -96.52,
+      "change_pct": -0.38
     },
     "usdkrw": {
       "value": 1334.78,
-      "change": 0.0,
-      "change_pct": 0.0
+      "change": 1.53,
+      "change_pct": 0.11
     }
   },
   "gold": {
-    "price_usd": 3637.1,
-    "price_krw": 4854728,
-    "change": -9.6,
-    "change_pct": -0.26
+    "price_usd": 3622.4,
+    "price_krw": 4835106,
+    "change": 0.0,
+    "change_pct": 0.0
   },
-  "updated": "2026-12-28 09:29",
+  "updated": "2026-12-29 12:24",
   "error": null
 }
