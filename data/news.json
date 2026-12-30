@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "내년 소상공인 정책금융 16.7조 공급…이자 부담 낮춘다",
-      "url": "https://n.news.naver.com/mnews/article/016/0002742852"
+      "title": "한화에어로, LAH용 대전차 유도미사일 '천검' 첫 출하",
+      "url": "https://n.news.naver.com/mnews/article/018/0006432607"
     },
     {
-      "title": "금감원, 내년 기업공시서식 개정…임원 보수·성과 공시 연 1회로 조정",
-      "url": "https://n.news.naver.com/mnews/article/030/0003501805"
+      "title": "NH-Amundi자산운용, 신용인 신임 대표이사 선임",
+      "url": "https://n.news.naver.com/mnews/article/277/0005862388"
     },
     {
-      "title": "신규 철도사업 103.6조 '역대 최대'…GTX-D·E·F 국가계획 반영",
-      "url": "https://n.news.naver.com/mnews/article/014/0005625871"
+      "title": "기업심리 2년새 최대폭 하락…중기는 대출금리도 5% 육박",
+      "url": "https://n.news.naver.com/mnews/article/025/0003576044"
     },
     {
-      "title": "무신사, 개발 직군 허물고 ‘AI 네이티브’ 신입 뽑는다",
-      "url": "https://n.news.naver.com/mnews/article/018/0006431524"
+      "title": "유통업계, 새해 할인전…백화점 최대 70%·대형마트 한우 반값",
+      "url": "https://n.news.naver.com/mnews/article/001/0016526720"
     },
     {
-      "title": "정부 “한은 세종 이전, 발권력 거절 보복 아냐”… 가짜뉴스 수사 의뢰 경고",
-      "url": "https://n.news.naver.com/mnews/article/023/0004017903"
+      "title": "월급쟁이 ‘스텔스 증세’ 손본다…소득세 과표 2년마다 물가 연동",
+      "url": "https://n.news.naver.com/mnews/article/025/0003575961"
     },
     {
-      "title": "국민성장펀드, 올해 34.7조원 첨단전략산업에 공급…목표치 초과 달성",
-      "url": "https://n.news.naver.com/mnews/article/029/0003066705"
+      "title": "서소문고가 붕괴, 노후화 간과한 해체 탓…이상징후 대응도 미흡",
+      "url": "https://n.news.naver.com/mnews/article/421/0009370210"
     },
     {
-      "title": "김기문 중기중앙회장 “대기업 중심 성장 한계…2027년 균형 성장의 해로”",
-      "url": "https://n.news.naver.com/mnews/article/016/0002742838"
+      "title": "SM상선, 한국해운조합 해운안전대상 수상",
+      "url": "https://n.news.naver.com/mnews/article/014/0005626443"
     },
     {
-      "title": "\"코스피 7764 돼야 본전\"…고점에 산 개미, 외국인 48조 벌 때 29조 잃었다",
-      "url": "https://n.news.naver.com/mnews/article/014/0005625793"
+      "title": "\"영업시간도 바뀐다더니\"…'최대 520% 성과급' 지급 확정한 신한은행",
+      "url": "https://n.news.naver.com/mnews/article/277/0005862236"
     },
     {
-      "title": "셀트리온, 식약처·미국 FDA에 자가면역질환신약 임상1상 신청",
-      "url": "https://n.news.naver.com/mnews/article/001/0016524769"
+      "title": "삼성전자, 내달 4일 '오디세이 게이밍 모니터' 신제품 공개",
+      "url": "https://n.news.naver.com/mnews/article/001/0016526937"
     },
     {
-      "title": "부동산 PF대출 118.4조…금리·공사비 상승에 연체율 올랐다",
-      "url": "https://n.news.naver.com/mnews/article/421/0009369903"
+      "title": "정부 “코로나 후반인 2022년 9월 경기 정점 찍고 하강”",
+      "url": "https://n.news.naver.com/mnews/article/366/0001214757"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5216.4,
-      "change": 77.31,
-      "change_pct": 1.5
+      "value": 5153.76,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 751.05,
-      "change": 13.35,
-      "change_pct": 1.81
+      "value": 767.13,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25090.63,
-      "change": -96.52,
-      "change_pct": -0.38
+      "value": 24936.33,
+      "change": -154.3,
+      "change_pct": -0.61
     },
     "usdkrw": {
-      "value": 1334.78,
-      "change": 1.53,
-      "change_pct": 0.11
+      "value": 1336.28,
+      "change": -0.86,
+      "change_pct": -0.06
     }
   },
   "gold": {
-    "price_usd": 3622.4,
-    "price_krw": 4835106,
-    "change": 0.0,
-    "change_pct": 0.0
+    "price_usd": 3561.6,
+    "price_krw": 4759294,
+    "change": -41.5,
+    "change_pct": -1.15
   },
-  "updated": "2026-12-29 12:24",
+  "updated": "2026-12-30 10:44",
   "error": null
 }
