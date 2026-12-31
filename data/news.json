@@ -1,66 +1,66 @@
 {
   "news": [
     {
-      "title": "한화에어로, LAH용 대전차 유도미사일 '천검' 첫 출하",
-      "url": "https://n.news.naver.com/mnews/article/018/0006432607"
+      "title": "공정위, 네이버·두나무 합병 불허…시장 독과점 우려(종합)",
+      "url": "https://n.news.naver.com/mnews/article/001/0016528303"
     },
     {
-      "title": "NH-Amundi자산운용, 신용인 신임 대표이사 선임",
-      "url": "https://n.news.naver.com/mnews/article/277/0005862388"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/449/0000372429"
     },
     {
-      "title": "기업심리 2년새 최대폭 하락…중기는 대출금리도 5% 육박",
-      "url": "https://n.news.naver.com/mnews/article/025/0003576044"
+      "title": "\"AI시대 노사가 함께 푼다\"…HD현대重, 업계 첫 산업전환 특별협약",
+      "url": "https://n.news.naver.com/mnews/article/079/0004225366"
     },
     {
-      "title": "유통업계, 새해 할인전…백화점 최대 70%·대형마트 한우 반값",
-      "url": "https://n.news.naver.com/mnews/article/001/0016526720"
+      "title": "온누리 최대 10% 할인…소상공인 대출이자 3%p·산재보험료 80% 지원",
+      "url": "https://n.news.naver.com/mnews/article/421/0009374195"
     },
     {
-      "title": "월급쟁이 ‘스텔스 증세’ 손본다…소득세 과표 2년마다 물가 연동",
-      "url": "https://n.news.naver.com/mnews/article/025/0003575961"
+      "title": "한화에어로, K9 자주포 성능개량 K9A2 개발 완료…2028년 양산",
+      "url": "https://n.news.naver.com/mnews/article/001/0016529286"
     },
     {
-      "title": "서소문고가 붕괴, 노후화 간과한 해체 탓…이상징후 대응도 미흡",
-      "url": "https://n.news.naver.com/mnews/article/421/0009370210"
+      "title": "한국앤컴퍼니그룹 '회장실' 신설…회장실장 방범석·법무실장 류창범",
+      "url": "https://n.news.naver.com/mnews/article/277/0005862866"
     },
     {
-      "title": "SM상선, 한국해운조합 해운안전대상 수상",
-      "url": "https://n.news.naver.com/mnews/article/014/0005626443"
+      "title": "HS효성그룹, 연말 이웃사랑 성금 2억원 기탁",
+      "url": "https://n.news.naver.com/mnews/article/079/0004225168"
     },
     {
-      "title": "\"영업시간도 바뀐다더니\"…'최대 520% 성과급' 지급 확정한 신한은행",
-      "url": "https://n.news.naver.com/mnews/article/277/0005862236"
+      "title": "코인 대신 자사주 사들이는 '큰손'들…스트래티지, 비트코인 매입액 10배 투입",
+      "url": "https://n.news.naver.com/mnews/article/421/0009373227"
     },
     {
-      "title": "삼성전자, 내달 4일 '오디세이 게이밍 모니터' 신제품 공개",
-      "url": "https://n.news.naver.com/mnews/article/001/0016526937"
+      "title": "평범한 월급쟁이 '매출 4조' 일궜다…윤윤수 명예회장 별세",
+      "url": "https://n.news.naver.com/mnews/article/015/0005371407"
     },
     {
-      "title": "정부 “코로나 후반인 2022년 9월 경기 정점 찍고 하강”",
-      "url": "https://n.news.naver.com/mnews/article/366/0001214757"
+      "title": "이승하 대웅제약 부사장[프로필]",
+      "url": "https://n.news.naver.com/mnews/article/119/0003172699"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5153.76,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 767.13,
+      "value": 761.8,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 24936.33,
-      "change": -154.3,
-      "change_pct": -0.61
+      "value": 24729.82,
+      "change": -206.51,
+      "change_pct": -0.83
     },
     "usdkrw": {
-      "value": 1336.28,
-      "change": -0.86,
-      "change_pct": -0.06
+      "value": 1331.76,
+      "change": 1.21,
+      "change_pct": 0.09
     }
   },
   "gold": {
@@ -69,6 +69,6 @@
     "change": -41.5,
     "change_pct": -1.15
   },
-  "updated": "2026-12-30 10:44",
+  "updated": "2026-12-31 10:28",
   "error": null
 }
