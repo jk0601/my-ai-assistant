@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "김성환 “재생에너지·원전 조화…2040년 석탄발전 폐지 해법 담겠다”[신년사]",
-      "url": "https://n.news.naver.com/mnews/article/018/0006433614"
+      "title": "홍지선 국토부 장관 “공공·민간 역량 총동원해 주택공급 전격전”[신년사]",
+      "url": "https://n.news.naver.com/mnews/article/011/0004698665"
     },
     {
-      "title": "자동차 회사는 로봇, 조선은 발전기…업종 경계 허무는 제조업 [Ahead 2027]",
-      "url": "https://n.news.naver.com/mnews/article/016/0002743925"
+      "title": "노태문 삼성전자 사장, KEA 신임 회장 취임…\"전자·IT 글로벌 AI 주역 도약\"",
+      "url": "https://n.news.naver.com/mnews/article/469/0000974947"
+    },
+    {
+      "title": "탄생 18년 비트코인, 월가 안착…블록체인은 금융 인프라로[도예리의 디지털자산 노트]",
+      "url": "https://n.news.naver.com/mnews/article/011/0004698783"
+    },
+    {
+      "title": "10개월간 묶어둔 휘발유 최고가격, 오늘 푼다",
+      "url": "https://n.news.naver.com/mnews/article/025/0003576637"
+    },
+    {
+      "title": "“글로벌화 가속” 주문한 곽노정 사장, 해외 생산기지 투자 힘실린다",
+      "url": "https://n.news.naver.com/mnews/article/016/0002744319"
+    },
+    {
+      "title": "테슬라, 보조금 전액 지급 대상 아닌 차종만 최대 170만원 인상",
+      "url": "https://n.news.naver.com/mnews/article/366/0001215257"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/001/0016530051"
+      "url": "https://n.news.naver.com/mnews/article/056/0012324531"
     },
     {
-      "title": "정용진, 마러라고서 트럼프·머스크와 신년맞이…\"글로벌 공동 투자 모색\"",
-      "url": "https://n.news.naver.com/mnews/article/005/0001894578"
+      "title": "두산 박정원 “AI시대 적기 투자…사업성 변하면 유연하게 대응”",
+      "url": "https://n.news.naver.com/mnews/article/028/0002839538"
     },
     {
-      "title": "2026년 연간 수출 '1조 1931억 달러'…역대 최대(상보)",
-      "url": "https://n.news.naver.com/mnews/article/421/0009376368"
+      "title": "롯데백화점 \"연말 카운트다운에 5만명\"…불꽃·레이저쇼 선봬",
+      "url": "https://n.news.naver.com/mnews/article/001/0016531059"
     },
     {
-      "title": "“대출 없이 전액 현금으로”…성수동 빌딩 470억에 사들인 뷰티업계 ‘큰 손’",
-      "url": "https://n.news.naver.com/mnews/article/016/0002743951"
-    },
-    {
-      "title": "홍지선 국토장관 \"새해 주택공급 전격전...역량 총동원\"",
-      "url": "https://n.news.naver.com/mnews/article/008/0005462770"
-    },
-    {
-      "title": "KB국민은행, 1월부터 모기지보험·대환대출 재개",
-      "url": "https://n.news.naver.com/mnews/article/001/0016529361"
-    },
-    {
-      "title": "KAI, KF-21 연내 8대 인도 완료…첫해 목표 100% 달성",
-      "url": "https://n.news.naver.com/mnews/article/016/0002743999"
-    },
-    {
-      "title": "새해도 팍팍한 살림살이… 가공식품 4% 뛰고, 한은 “1월 물가도 3% 안팎”",
-      "url": "https://n.news.naver.com/mnews/article/661/0000088927"
+      "title": "\"친환경차 살까 말까?\"…전기차 세제 혜택 올해 최대 193만 원 줄고 하이브리드차는 감면 종료",
+      "url": "https://n.news.naver.com/mnews/article/660/0000124930"
     }
   ],
   "stocks": {
@@ -69,6 +69,6 @@
     "change": -41.5,
     "change_pct": -1.15
   },
-  "updated": "2027-01-01 10:45",
+  "updated": "2027-01-02 10:47",
   "error": null
 }
